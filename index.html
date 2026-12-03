@@ -1,1 +1,289 @@
-// Apresentcao do portal & Menu
+<!-- Apresentação inicial -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>POKE BUSCA</title>
+    <meta name="description"
+        content="Encontre informações detalhadas sobre os Pokémon, incluindo habilidades, tipos, evoluções e características de cada espécie.">
+    <link rel="stylesheet" href="css/global.css">
+    <script src="js/script.js" defer></script>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Cabeçalho -->
+    <header class="cabecalho">
+        <div class="conteudo-cabecalho conteiner">
+
+            <!-- Logotipo -->
+            <div class="conteiner-logotipo">
+                <a href="#inicio" class="logotipo" aria-label="Poké Busca - início">
+                    <span class="marca-logotipo">◉</span>
+                    <span class="texto-logotipo">POKE <strong>BUSCA</strong></span>
+                </a>
+            </div>
+
+            <!-- Menu de navegação -->
+            <nav class="navegacao" aria-label="Navegação principal">
+                <a href="#inicio">Início</a>
+                <a href="#colecoes">Pokémons</a>
+                <a href="#fogo">Fogo</a>
+                <a href="#agua">Água</a>
+                <a href="#terra">Terra</a>
+                <a href="#plantas">Plantas</a>
+            </nav>
+
+        </div>
+    </header>
+
+    <!-- Banner principal -->
+    <main>
+
+        <section class="destaque" id="inicio">
+            <div class="conteiner conteudo-destaque">
+
+                <div class="imagem-destaque">
+                    <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/25.png"
+                        alt="Pikachu representando o Poké Busca">
+                </div>
+
+                <div class="texto-destaque">
+                    <span class="subtitulo-destaque">POKE Busca</span>
+
+                    <h1>Detalhes que revelam as características únicas dos Pokémon.</h1>
+                    <p>
+                        Explore tipos, habilidades, evoluções, altura, peso e muito mais.
+                        O Poké Busca reúne informações para ajudar você a conhecer cada
+                        Pokémon e fortalecer sua jornada.
+                    </p>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Coleções de tipos -->
+        <section class="colecoes" id="colecoes">
+
+            <div class="conteiner">
+
+                <div class="titulo-secao">
+                    <h2>Descubra os Pokémon</h2>
+                    <p>Conheça características únicas de cada tipo elemental.</p>
+                </div>
+
+                <div class="grade-colecoes" id="gradeColecoes">
+
+                    <a class="cartao-colecao" href="#fogo">
+                        <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/6.png"
+                            alt="Charizard, Pokémon de Fogo">
+                        <h3>Pokémon de Fogo</h3>
+                        <p>Energia, calor e ataques poderosos.</p>
+                    </a>
+
+                    <a class="cartao-colecao" href="#agua">
+                        <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/9.png"
+                            alt="Blastoise, Pokémon de Água">
+                        <h3>Pokémon de Água</h3>
+                        <p>Resistência, fluidez e equilíbrio.</p>
+                    </a>
+
+                    <a class="cartao-colecao" href="#terra">
+                        <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/112.png"
+                            alt="Rhydon, Pokémon de Terra">
+                        <h3>Pokémon de Terra</h3>
+                        <p>Força, defesa e conexão com o ambiente.</p>
+                    </a>
+
+                    <a class="cartao-colecao" href="#plantas">
+                        <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/3.png"
+                            alt="Venusaur, Pokémon de Planta">
+                        <h3>Pokémon de Planta</h3>
+                        <p>Crescimento, estratégia e recuperação.</p>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Seção de Fogo -->
+        <section class="secao-fogo secao" id="fogo">
+            <div class="conteiner conteudo-secao">
+                <div class="imagem-secao">
+                    <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/4.png"
+                        alt="Charmander, representante do tipo Fogo">
+                </div>
+
+                <div class="texto-secao">
+                    <h2>Pokémon de Fogo</h2>
+                    <p>
+                        Os Pokémon de Fogo são conhecidos pela energia, coragem e poder
+                        ofensivo. Muitos utilizam chamas, calor e técnicas intensas em batalha.
+                    </p>
+                    <p>
+                        No Poké Busca, você pode consultar seus tipos secundários, habilidades,
+                        evoluções e dados físicos para entender melhor cada integrante da equipe.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Seção de Água -->
+        <section class="secao-agua secao" id="agua">
+
+            <div class="conteiner conteudo-secao">
+
+                <div class="texto-secao">
+                    <h2>Pokémon de Água</h2>
+
+                    <p>
+                        Os Pokémon de Água representam adaptação, equilíbrio e resistência.
+                        Eles podem viver em rios, mares, lagos e diferentes ambientes aquáticos.
+                    </p>
+                    <p>
+                        Suas habilidades são importantes para exploração, defesa e estratégias
+                        de batalha. Alguns também combinam Água com tipos como Gelo, Psíquico,
+                        Voador e Terra.
+                    </p>
+                    <p>Explore. Pesquise. Descubra.</p>
+                </div>
+
+                <div class="imagem-secao">
+                    <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/7.png"
+                        alt="Squirtle, representante do tipo Água">
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Seção de Terra -->
+        <section class="secao-terra secao" id="terra">
+            <div class="conteiner conteudo-secao">
+                <div class="imagem-secao">
+                    <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/95.png"
+                        alt="Onix, representante do tipo Terra">
+                </div>
+
+                <div class="texto-secao">
+                    <h2>Pokémon de Terra</h2>
+                    <p>
+                        Os Pokémon de Terra possuem grande força física e costumam se destacar
+                        pela resistência, estabilidade e domínio de terrenos difíceis.
+                    </p>
+                    <p>
+                        Eles são especialmente importantes em equipes que precisam de defesa,
+                        controle de campo e ataques eficazes contra tipos Elétrico, Fogo e Pedra.
+                    </p>
+                    <div class="botao-terra">
+                        <a href="#colecoes" class="botao-principal">Ver tipos disponíveis</a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Seção de Plantas -->
+        <section class="secao-plantas secao" id="plantas">
+
+            <div class="conteiner">
+
+                <div class="titulo-secao">
+                    <span class="subtitulo-plantas">DICAS ESPECIAIS</span>
+                    <h2>Conheça os Pokémon de Planta</h2>
+                    <p>
+                        Observe seus habitats, habilidades e evoluções para montar uma equipe
+                        mais equilibrada e preparada para diferentes desafios.
+                    </p>
+                </div>
+
+                <div class="grade-dicas">
+
+                    <!-- Dicas de habilidades -->
+                    <div class="cartao-dica">
+                        <div class="imagem-dica">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1.png"
+                                alt="Bulbasaur, Pokémon de Planta e Veneno">
+                        </div>
+
+                        <div class="texto-dica">
+                            <h3>Habilidades naturais</h3>
+                            <p>
+                                Muitos Pokémon de Planta usam sementes, folhas e energia natural
+                                para atacar, recuperar pontos de vida e auxiliar a equipe.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Dicas de evolução -->
+                    <div class="cartao-dica">
+                        <div class="imagem-dica">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/114.png"
+                                alt="Tangela, Pokémon de Planta">
+                        </div>
+
+                        <div class="texto-dica">
+                            <h3>Evoluções e estratégias</h3>
+                            <p>
+                                Analise os níveis de evolução, os tipos secundários e as
+                                habilidades para escolher o Pokémon ideal para cada batalha.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Contato -->
+        <section class="contato secao" id="contato">
+
+            <div class="conteiner conteudo-contato">
+
+                <h2>Continue sua jornada Pokémon</h2>
+
+                <p>Pesquise novos Pokémon, compare tipos e descubra novas possibilidades para sua equipe.</p>
+
+                <div class="botoes-contato">
+                    <a href="#colecoes" class="botao-principal">
+                        Explorar Pokémon
+                    </a>
+                    <a href="https://pokeapi.co/" target="_blank" rel="noopener noreferrer" class="botao-secundario">
+                        Conhecer a PokéAPI
+                    </a>
+                    <a href="#inicio" class="botao-principal">
+                        Voltar ao início
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Rodapé -->
+    <footer class="rodape">
+
+        <div class="conteiner">
+            <p>2026 Poké Busca · Projeto Integrador</p>
+        </div>
+
+    </footer>
+
+</body>
+
+</html>
