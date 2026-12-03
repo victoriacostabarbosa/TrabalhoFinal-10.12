@@ -21,5 +21,21 @@
 3. As fotos de todos os participantes devem aparecer no site, indicando quem é o aluno.
 
 ## Do que se trata a página "index.html"? 
+O projeto é basicamente o desenvolvimento de um site chamado Poke Busca, focado na pesquisa de informações sobre Pokémon. O visual irá transmitir uma estética limpa visualmente, moderna e minimalista, priorizando uma boa organização visual, navegação fácil e leitura confortável. 
+A aplicação irá funcionar como uma página inicial de apresentação e, depois, como um instrumento de consulta. O usuário poderá navegar entre os Pokémons, visualizar informações individuais e filtrar os resultados por tipos elementais, como Fogo, Água, Terra e Plantas. 
 
+<<<<<<< HEAD
 texto   
+=======
+## Objetivo do site
+O objetivo principal do Poke Busca será unir informações sobre cada Pokémon em uma interface intuitiva. O sistema permitirá que o usuário conheça características específicas, compare categorias e consulte dados como: 
+
+- Nome do Pokemon
+- Número da Pokédex
+- Imagem no Pokemon
+- Tipos elementais
+- Habilidades
+- Evoluções
+- Altura 
+- Peso
+>>>>>>> ffcc92b691d1553dc6633f91a60abe4c57c4b0d7
