@@ -23,4 +23,4 @@
 ## Do que se trata a página "index.html"? 
 
 O projeto é basicamente o desenvolvimento de um site chamado Poke Busca, focado na pesquisa de informações sobre Pokémon. O visual irá transmitir uma estética limpa visualmente, moderna e minimalista, priorizando uma boa organização visual, navegação fácil e leitura confortável. 
-A aplicação funcionará como uma página inicial de apresentação e, depois, como um instrumento de consulta. O usuário poderá navegar entre os Pokémon, visualizar informações individuais e filtrar os resultados por tipos elementais, como Fogo, Água, Terra e Plantas. 
+A aplicação irá funcionar como uma página inicial de apresentação e, depois, como um instrumento de consulta. O usuário poderá navegar entre os Pokémons, visualizar informações individuais e filtrar os resultados por tipos elementais, como Fogo, Água, Terra e Plantas. 
