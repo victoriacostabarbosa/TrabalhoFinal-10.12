@@ -5,11 +5,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>POKE BUSCA</title>
+    <title>Poké Busca | Portal Pokédex</title>
     <meta name="description"
-        content="Encontre informações detalhadas sobre os Pokémon, incluindo habilidades, tipos, evoluções e características de cada espécie.">
+        content="Explore o universo Pokémon consumindo dados reais de uma API pública. Projeto de estudo com HTML5, CSS3 e JavaScript ES6.">
     <link rel="stylesheet" href="css/global.css">
     <script src="js/script.js" defer></script>
+    <script src="js/menu.js" defer></script>
 
     <link
         href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
@@ -30,22 +31,25 @@
                 </a>
             </div>
 
+            <!-- Botão do menu (aparece só em telas pequenas) -->
+            <button class="botao-menu" id="botaoMenu" type="button" aria-label="Abrir menu" aria-expanded="false"
+                aria-controls="menuNavegacao">☰</button>
+
             <!-- Menu de navegação -->
-            <nav class="navegacao" aria-label="Navegação principal">
+            <nav class="navegacao" id="menuNavegacao" aria-label="Navegação principal">
                 <a href="#inicio">Início</a>
-                <a href="#colecoes">Pokémons</a>
-                <a href="#fogo">Fogo</a>
-                <a href="#agua">Água</a>
-                <a href="#terra">Terra</a>
-                <a href="#plantas">Plantas</a>
+                <a href="#projeto">Sobre o projeto</a>
+                <a href="#pokeapi">PokéAPI</a>
+                <a href="#tecnologias">Tecnologias</a>
+                <a href="#responsivo">Navegação</a>
             </nav>
 
         </div>
     </header>
 
-    <!-- Banner principal -->
     <main>
 
+        <!-- Banner principal -->
         <section class="destaque" id="inicio">
             <div class="conteiner conteudo-destaque">
 
@@ -57,23 +61,56 @@
                 <div class="texto-destaque">
                     <span class="subtitulo-destaque">POKE Busca</span>
 
+<<<<<<< HEAD
                     <h1>Apresentação da API</h1>
                     <p>
                         Este portal foi criado para mostrar, na prática, como uma aplicação web consome dados de uma API. Aqui você pode pesquisar e conhecer Pokémon, ver suas imagens, tipos, habilidades e estatísticas, tudo carregado em tempo real, sem que nenhuma informação esteja escrita manualmente no código.
                         Mais do que uma Pokédex, o projeto é um laboratório de estudo: ele reúne os conceitos de requisições assíncronas, manipulação do DOM e construção de interfaces responsivas em um tema divertido e familiar.
 
                     </p>
+=======
+                    <h1>Portal Pokédex</h1>
+                    <p>Explore o universo Pokémon consumindo dados reais de uma API pública.</p>
+>>>>>>> db31da0e457714eb8c6bdad7dce6079292287912
 
+                    <a href="#projeto" class="botao-principal">Começar a explorar</a>
                 </div>
             </div>
         </section>
 
-        <!-- Coleções de tipos -->
-        <section class="colecoes" id="colecoes">
+        <!-- Propósito do portal -->
+        <section class="secao-clara secao" id="projeto">
+            <div class="conteiner conteudo-secao">
 
+                <div class="imagem-secao">
+                    <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/479.png"
+                        alt="Rotom, representando o portal como um laboratório de estudo">
+                </div>
+
+                <div class="texto-secao">
+                    <h2>Sobre este projeto</h2>
+                    <p>
+                        Este portal foi criado para mostrar, na prática, como uma aplicação web consome dados
+                        de uma API. Aqui você pode pesquisar e conhecer Pokémon, ver suas imagens, tipos,
+                        habilidades e estatísticas, tudo carregado em tempo real, sem que nenhuma informação
+                        esteja escrita manualmente no código.
+                    </p>
+                    <p>
+                        Mais do que uma Pokédex, o projeto é um laboratório de estudo: ele reúne os conceitos
+                        de requisições assíncronas, manipulação do DOM e construção de interfaces responsivas
+                        em um tema divertido e familiar.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Contextualização da PokéAPI -->
+        <section class="secao-branca secao" id="pokeapi">
             <div class="conteiner">
 
                 <div class="titulo-secao">
+<<<<<<< HEAD
                     <h2>Descubra os Pokémons</h2>
                     <p>Conheça características únicas de cada tipo elemental.</p>
                 </div>
@@ -128,158 +165,169 @@
                         A PokéAPI é uma API pública e gratuita que reúne informações sobre o universo Pokémon: 
                         espécies, tipos, habilidades, movimentos, evoluções e muito mais. Ela é a fonte de todos os dados exibidos neste portal.
 
+=======
+                    <h2>O que é a PokéAPI?</h2>
+                    <p>
+                        A PokéAPI é uma API pública e gratuita que reúne informações sobre o universo Pokémon:
+                        espécies, tipos, habilidades, movimentos, evoluções e muito mais. Ela é a fonte de
+                        todos os dados exibidos neste portal.
+>>>>>>> db31da0e457714eb8c6bdad7dce6079292287912
                     </p>
 
                 </div>
 
-            </div>
+                <h3 class="subtitulo-grade">Por que ela é ideal para aprender?</h3>
 
-        </section>
+                <div class="grade-info">
 
-        <!-- Seção de Água -->
-        <section class="secao-agua secao" id="agua">
+                    <article class="cartao-info">
+                        <span class="etiqueta-info">REST</span>
+                        <h3>RESTful</h3>
+                        <p>
+                            Os dados são acessados por endereços (URLs) organizados por recurso, como
+                            <code>/pokemon/pikachu</code>, o que torna as requisições simples de entender
+                            e de testar.
+                        </p>
+                    </article>
 
-            <div class="conteiner conteudo-secao">
+                    <article class="cartao-info">
+                        <span class="etiqueta-info">JSON</span>
+                        <h3>Formato JSON aberto</h3>
+                        <p>
+                            As respostas chegam em JSON, um formato leve e fácil de ler e de manipular
+                            com JavaScript.
+                        </p>
+                    </article>
 
-                <div class="texto-secao">
-                    <h2>Pokémon de Água</h2>
+                    <article class="cartao-info">
+                        <span class="etiqueta-info">CORS</span>
+                        <h3>CORS liberado</h3>
+                        <p>
+                            O navegador pode fazer as requisições diretamente do front-end, sem precisar
+                            de servidor intermediário.
+                        </p>
+                    </article>
 
-                    <p>
-                        Os Pokémon de Água representam adaptação, equilíbrio e resistência.
-                        Eles podem viver em rios, mares, lagos e diferentes ambientes aquáticos.
-                    </p>
-                    <p>
-                        Suas habilidades são importantes para exploração, defesa e estratégias
-                        de batalha. Alguns também combinam Água com tipos como Gelo, Psíquico,
-                        Voador e Terra.
-                    </p>
-                    <p>Explore. Pesquise. Descubra.</p>
-                </div>
+                    <article class="cartao-info">
+                        <span class="etiqueta-info">Livre</span>
+                        <h3>Sem chaves secretas</h3>
+                        <p>
+                            Não há cadastro nem token de autenticação, então qualquer pessoa pode começar
+                            a usar imediatamente.
+                        </p>
+                    </article>
 
-                <div class="imagem-secao">
-                    <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/7.png"
-                        alt="Squirtle, representante do tipo Água">
-                </div>
-
-            </div>
-
-        </section>
-
-        <!-- Seção de Terra -->
-        <section class="secao-terra secao" id="terra">
-            <div class="conteiner conteudo-secao">
-                <div class="imagem-secao">
-                    <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/95.png"
-                        alt="Onix, representante do tipo Terra">
-                </div>
-
-                <div class="texto-secao">
-                    <h2>Pokémon de Terra</h2>
-                    <p>
-                        Os Pokémon de Terra possuem grande força física e costumam se destacar
-                        pela resistência, estabilidade e domínio de terrenos difíceis.
-                    </p>
-                    <p>
-                        Eles são especialmente importantes em equipes que precisam de defesa,
-                        controle de campo e ataques eficazes contra tipos Elétrico, Fogo e Pedra.
-                    </p>
-                    <div class="botao-terra">
-                        <a href="#colecoes" class="botao-principal">Ver tipos disponíveis</a>
-                    </div>
                 </div>
 
             </div>
         </section>
 
-        <!-- Seção de Plantas -->
-        <section class="secao-plantas secao" id="plantas">
-
+        <!-- Tecnologias empregadas -->
+        <section class="secao-suave secao" id="tecnologias">
             <div class="conteiner">
 
                 <div class="titulo-secao">
-                    <span class="subtitulo-plantas">DICAS ESPECIAIS</span>
-                    <h2>Conheça os Pokémon de Planta</h2>
+                    <h2>Como o portal foi construído</h2>
                     <p>
-                        Observe seus habitats, habilidades e evoluções para montar uma equipe
-                        mais equilibrada e preparada para diferentes desafios.
+                        Todo o projeto foi feito apenas com essas três tecnologias, sem frameworks, para
+                        reforçar os fundamentos do desenvolvimento front-end.
                     </p>
                 </div>
 
-                <div class="grade-dicas">
-
-                    <!-- Dicas de habilidades -->
-                    <div class="cartao-dica">
-                        <div class="imagem-dica">
-                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1.png"
-                                alt="Bulbasaur, Pokémon de Planta e Veneno">
-                        </div>
-
-                        <div class="texto-dica">
-                            <h3>Habilidades naturais</h3>
-                            <p>
-                                Muitos Pokémon de Planta usam sementes, folhas e energia natural
-                                para atacar, recuperar pontos de vida e auxiliar a equipe.
-                            </p>
-                        </div>
-                    </div>
-
-                    <!-- Dicas de evolução -->
-                    <div class="cartao-dica">
-                        <div class="imagem-dica">
-                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/114.png"
-                                alt="Tangela, Pokémon de Planta">
-                        </div>
-
-                        <div class="texto-dica">
-                            <h3>Evoluções e estratégias</h3>
-                            <p>
-                                Analise os níveis de evolução, os tipos secundários e as
-                                habilidades para escolher o Pokémon ideal para cada batalha.
-                            </p>
-                        </div>
-                    </div>
-
+                <div class="tabela-rolagem">
+                    <table class="tabela-tecnologias">
+                        <thead>
+                            <tr>
+                                <th scope="col">Tecnologia</th>
+                                <th scope="col">Papel no projeto</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <th scope="row">HTML5</th>
+                                <td>Estrutura semântica das páginas e dos conteúdos</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">CSS3</th>
+                                <td>Estilização, layout com Flexbox e Grid e adaptação a diferentes telas</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">JavaScript (ES6)</th>
+                                <td>Consumo da API com <code>fetch</code>, <code>async/await</code> e
+                                    atualização dinâmica da página</td>
+                            </tr>
+                        </tbody>
+                    </table>
                 </div>
 
             </div>
-
         </section>
 
-        <!-- Contato -->
-        <section class="contato secao" id="contato">
+        <!-- Navegação responsiva -->
+        <section class="secao-clara secao secao-invertida" id="responsivo">
+            <div class="conteiner conteudo-secao">
 
+                <div class="texto-secao">
+                    <h2>Feito para qualquer tela</h2>
+                    <p>
+                        O portal se adapta a computadores, tablets e celulares. Em telas menores, o menu se
+                        recolhe em um botão (☰) que abre e fecha a navegação, mantendo o acesso rápido a todas
+                        as páginas sem ocupar espaço da tela.
+                    </p>
+                </div>
+
+                <div class="imagem-secao">
+                    <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/133.png"
+                        alt="Eevee, representando a adaptação a diferentes telas">
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Chamada final -->
+        <section class="contato secao" id="contato">
             <div class="conteiner conteudo-contato">
 
-                <h2>Continue sua jornada Pokémon</h2>
+                <h2>Dados fornecidos pela PokéAPI</h2>
 
-                <p>Pesquise novos Pokémon, compare tipos e descubra novas possibilidades para sua equipe.</p>
+                <p>Conheça a API que alimenta o portal e veja como as requisições funcionam.</p>
 
                 <div class="botoes-contato">
+<<<<<<< HEAD
                     <a href="#colecoes" class="botao-principal">
                         Começar a explorar
                     </a>
                     <a href="https://pokeapi.co/" target="_blank" rel="noopener noreferrer" class="botao-secundario">
+=======
+                    <a href="https://pokeapi.co/" target="_blank" rel="noopener noreferrer"
+                        class="botao-principal">
+>>>>>>> db31da0e457714eb8c6bdad7dce6079292287912
                         Conhecer a PokéAPI
                     </a>
-                    <a href="#inicio" class="botao-principal">
+                    <a href="#inicio" class="botao-secundario">
                         Voltar ao início
                     </a>
-
                 </div>
 
             </div>
-
         </section>
 
     </main>
 
     <!-- Rodapé -->
     <footer class="rodape">
-
         <div class="conteiner">
+<<<<<<< HEAD
             <p> Projeto desenvolvido para fins educacionais · Dados fornecidos pela PokéAPI · Pokémon e seus personagens são marcas de seus respectivos proprietários.</p>
+=======
+            <p>2026 Poké Busca · Projeto desenvolvido para fins educacionais · Projeto Integrador</p>
+            <p>
+                Dados fornecidos pela <a href="https://pokeapi.co" target="_blank"
+                    rel="noopener noreferrer">PokéAPI</a>. Pokémon e seus personagens são marcas de seus
+                respectivos proprietários.
+            </p>
+>>>>>>> db31da0e457714eb8c6bdad7dce6079292287912
         </div>
-
     </footer>
 
 </body>
