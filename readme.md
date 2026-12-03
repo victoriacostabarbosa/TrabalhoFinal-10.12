@@ -1,4 +1,12 @@
 # Projeto final 
 ---
 ## Requisitos
-RF, 
+RF -  
+
+RNF - 
+
+RN -
+
+## Do que se trata a página "index.html"? 
+
+texto
