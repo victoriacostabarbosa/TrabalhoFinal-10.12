@@ -1,0 +1,416 @@
+/* CSS básico — Poké Busca */
+
+:root {
+    --azul: #396f9f;
+    --azul-escuro: #213b59;
+    --azul-claro: #eaf4fb;
+    --rosa: #f2dde0;
+    --rosa-escuro: #a66f7d;
+    --amarelo: #f5c542;
+    --fundo: #faf8f6;
+    --branco: #ffffff;
+    --texto: #51474a;
+    --cinza: #777078;
+    --borda: #e5dddd;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+
+body {
+    background: var(--fundo);
+    color: var(--texto);
+    font-family: "DM Sans", Arial, sans-serif;
+    line-height: 1.6;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+.conteiner {
+    width: 90%;
+    max-width: 1160px;
+    margin: 0 auto;
+}
+
+.secao {
+    padding: 70px 0;
+}
+
+/* Cabeçalho */
+
+.cabecalho {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: var(--branco);
+    border-bottom: 1px solid var(--borda);
+}
+
+.conteudo-cabecalho {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    min-height: 70px;
+}
+
+.logotipo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--azul-escuro);
+    font-weight: 700;
+}
+
+.marca-logotipo {
+    display: flex;
+    width: 32px;
+    height: 32px;
+    border: 2px solid var(--azul-escuro);
+    border-radius: 50%;
+    color: var(--rosa-escuro);
+}
+
+.texto-logotipo {
+    color: var(--azul);
+}
+
+.navegacao {
+    display: flex;
+    gap: 8px;
+}
+
+.navegacao a {
+    padding: 7px 10px;
+    border-radius: 20px;
+    color: var(--texto);
+    font-size: 14px;
+}
+
+.navegacao a:hover {
+    background: var(--azul-claro);
+    color: var(--azul);
+}
+
+/* Destaque principal */
+
+.destaque {
+    padding: 70px 0;
+    background: linear-gradient(135deg, var(--azul-claro), var(--branco), #fff7dc);
+}
+
+.conteudo-destaque {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 50px;
+}
+
+.imagem-destaque {
+    display: flex;
+    min-height: 320px;
+    border-radius: 20px;
+    background: var(--branco);
+    box-shadow: 0 10px 25px rgba(33, 59, 89, 0.12);
+}
+
+.imagem-destaque img {
+    width: 330px;
+    height: 300px;
+}
+
+.subtitulo-destaque,
+.subtitulo-plantas {
+    color: var(--rosa-escuro);
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.texto-destaque h1,
+.titulo-secao h2,
+.texto-secao h2,
+.contato h2 {
+    color: var(--azul-escuro);
+    font-family: "Playfair Display", Georgia, serif;
+}
+
+.texto-destaque h1 {
+    margin-top: 15px;
+    font-size: 48px;
+    line-height: 1.1;
+}
+
+.texto-destaque p {
+    margin-top: 20px;
+    color: var(--cinza);
+}
+
+/* Títulos das seções */
+
+.titulo-secao {
+    margin-bottom: 35px;
+    text-align: center;
+}
+
+.titulo-secao h2,
+.texto-secao h2,
+.contato h2 {
+    font-size: 34px;
+}
+
+.titulo-secao p,
+.texto-secao p,
+.contato p {
+    margin-top: 10px;
+    color: var(--cinza);
+}
+
+/* Cartões de tipos */
+
+.colecoes {
+    background: var(--branco);
+}
+
+.grade-colecoes {
+    display: grid;
+    gap: 20px;
+}
+
+
+.cartao-colecao {
+  display: flex; 
+  flex-direction: column; 
+  border: 1px solid var(--borda); 
+  border-radius: 15px; 
+  background: var(--branco); 
+  text-align: center;
+  flex: 1; 
+}
+
+.cartao-colecao:hover {
+    box-shadow: 0 8px 20px rgba(33, 59, 89, 0.12);
+}
+
+.cartao-colecao img {
+    width: 100%;
+    height: 180px;
+    padding: 15px;
+    object-fit: contain;
+    background: var(--azul-claro);
+}
+
+.cartao-colecao h3 {
+    padding: 15px 15px 5px;
+    color: var(--azul-escuro);
+}
+
+.cartao-colecao p {
+    padding: 0 15px 18px;
+    color: var(--cinza);
+    font-size: 14px;
+}
+
+/* Seções dos tipos */
+
+.secao-fogo {
+    background: #fff2e7;
+}
+
+.secao-agua {
+    background: var(--branco);
+}
+
+.secao-terra {
+    background: var(--azul-claro);
+}
+
+.conteudo-secao {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 50px;
+}
+
+.secao-agua .imagem-secao {
+    order: 2;
+}
+
+.imagem-secao {
+    display: flex;
+    place-items: center;
+    min-height: 300px;
+    border-radius: 20px;
+    background: var(--branco);
+}
+
+.imagem-secao img {
+    width: 320px;
+    height: 270px;
+    object-fit: contain;
+}
+
+.texto-secao p + p {
+    margin-top: 15px;
+}
+
+/* Botões */
+
+.botao-principal,
+.botao-secundario {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 11px 20px;
+    border-radius: 25px;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.botao-principal {
+    background: var(--azul);
+    color: var(--branco);
+}
+
+.botao-principal:hover {
+    background: var(--azul-escuro);
+}
+
+.botao-secundario {
+    border: 1px solid var(--rosa-escuro);
+    color: var(--rosa-escuro);
+}
+
+.botao-secundario:hover {
+    background: var(--rosa);
+}
+
+/* Dicas de Planta */
+
+.secao-plantas {
+    background: var(--fundo);
+}
+
+.grade-dicas {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.cartao-dica {
+    border: 1px solid var(--borda);
+    border-radius: 15px;
+    background: var(--branco);
+}
+
+.imagem-dica {
+    background: #eff9ef;
+}
+
+.imagem-dica img {
+    width: 100%;
+    height: 230px;
+    padding: 20px;
+    object-fit: contain;
+}
+
+.texto-dica {
+    padding: 20px;
+}
+
+.texto-dica h3 {
+    color: var(--azul-escuro);
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 21px;
+}
+
+.texto-dica p {
+    margin-top: 8px;
+    color: var(--cinza);
+}
+
+/* Contato */
+
+.contato {
+    background: var(--azul-escuro);
+    text-align: center;
+}
+
+.contato h2 {
+    color: var(--branco);
+}
+
+.contato p {
+    color: #d5e3ef;
+}
+
+.botoes-contato {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.contato .botao-principal {
+    background: var(--amarelo);
+    color: var(--azul-escuro);
+}
+
+.contato .botao-secundario {
+    border-color: var(--branco);
+    color: var(--branco);
+}
+
+/* Rodapé */
+
+.rodape {
+    padding: 22px 0;
+    background: #142940;
+    color: var(--branco);
+    font-size: 13px;
+    text-align: center;
+}
+
+/* Responsividade */
+
+@media (max-width: 800px) {
+    .conteudo-cabecalho {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 12px 0;
+    }
+
+    .navegacao {
+        width: 100%;
+        overflow-x: auto;
+    }
+
+}
+
+@media (max-width: 520px) {
+    .conteiner {
+        width: calc(100% - 28px);
+    }
+
+    .secao,
+    .colecoes,
+    .destaque {
+        padding: 50px 0;
+    }
+
+    .texto-destaque h1 {
+        font-size: 36px;
+    }
+
+  
+
+    .botoes-contato {
+        align-items: stretch;
+        flex-direction: column;
+    }
+}
