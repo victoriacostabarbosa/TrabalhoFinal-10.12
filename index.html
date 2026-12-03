@@ -37,11 +37,12 @@
 
             <!-- Menu de navegação -->
             <nav class="navegacao" id="menuNavegacao" aria-label="Navegação principal">
-                <a href="#inicio">Início</a>
-                <a href="#projeto">Sobre o projeto</a>
-                <a href="#pokeapi">PokéAPI</a>
-                <a href="#tecnologias">Tecnologias</a>
-                <a href="#responsivo">Navegação</a>
+                <a href="#fogo" data-tipo="fogo">Fogo</a>
+                <a href="#agua" data-tipo="agua">Água</a>
+                <a href="#planta" data-tipo="planta">Planta</a>
+                <a href="#terra" data-tipo="terra">Terra</a>
+                <a href="#eletrico" data-tipo="eletrico">Elétrico</a>
+                <a href="#psiquico" data-tipo="psiquico">Psíquico</a>
             </nav>
 
         </div>
@@ -64,8 +65,66 @@
                     <h1>Portal Pokédex</h1>
                     <p>Explore o universo Pokémon consumindo dados reais de uma API pública.</p>
 
-                    <a href="#projeto" class="botao-principal">Começar a explorar</a>
+                    <a href="#tipos" class="botao-principal">Começar a explorar</a>
                 </div>
+            </div>
+        </section>
+
+        <!-- Tipos de Pokémon (destinos do menu) -->
+        <section class="secao-branca secao" id="tipos">
+            <div class="conteiner">
+
+                <div class="titulo-secao">
+                    <h2>Descubra os Pokémon</h2>
+                    <p>Conheça características únicas de cada tipo elemental.</p>
+                </div>
+
+                <div class="grade-tipos">
+
+                    <article class="cartao-tipo" id="fogo" data-tipo="fogo">
+                        <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/6.png"
+                            alt="Charizard, Pokémon de Fogo">
+                        <h3>Pokémon de Fogo</h3>
+                        <p>Energia, calor e ataques poderosos.</p>
+                    </article>
+
+                    <article class="cartao-tipo" id="agua" data-tipo="agua">
+                        <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/9.png"
+                            alt="Blastoise, Pokémon de Água">
+                        <h3>Pokémon de Água</h3>
+                        <p>Resistência, fluidez e equilíbrio.</p>
+                    </article>
+
+                    <article class="cartao-tipo" id="planta" data-tipo="planta">
+                        <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/3.png"
+                            alt="Venusaur, Pokémon de Planta">
+                        <h3>Pokémon de Planta</h3>
+                        <p>Crescimento, estratégia e recuperação.</p>
+                    </article>
+
+                    <article class="cartao-tipo" id="terra" data-tipo="terra">
+                        <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/112.png"
+                            alt="Rhydon, Pokémon de Terra">
+                        <h3>Pokémon de Terra</h3>
+                        <p>Força, defesa e conexão com o ambiente.</p>
+                    </article>
+
+                    <article class="cartao-tipo" id="eletrico" data-tipo="eletrico">
+                        <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/26.png"
+                            alt="Raichu, Pokémon Elétrico">
+                        <h3>Pokémon Elétrico</h3>
+                        <p>Velocidade, descargas e reflexos rápidos.</p>
+                    </article>
+
+                    <article class="cartao-tipo" id="psiquico" data-tipo="psiquico">
+                        <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/65.png"
+                            alt="Alakazam, Pokémon Psíquico">
+                        <h3>Pokémon Psíquico</h3>
+                        <p>Mente afiada, poderes especiais e estratégia.</p>
+                    </article>
+
+                </div>
+
             </div>
         </section>
 
