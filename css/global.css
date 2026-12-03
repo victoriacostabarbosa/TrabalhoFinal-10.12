@@ -46,9 +46,6 @@ img {
 /* Cabeçalho */
 
 .cabecalho {
-    position: sticky;
-    top: 0;
-    z-index: 10;
     background: var(--branco);
     border-bottom: 1px solid var(--borda);
 }
@@ -57,8 +54,8 @@ img {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 20px;
-    min-height: 70px;
+    gap: 5px;
+    min-height: 40px;
 }
 
 .logotipo {
@@ -115,15 +112,15 @@ img {
 
 .imagem-destaque {
     display: flex;
-    min-height: 320px;
+    min-height: 220px;
     border-radius: 20px;
     background: var(--branco);
     box-shadow: 0 10px 25px rgba(33, 59, 89, 0.12);
 }
 
 .imagem-destaque img {
-    width: 330px;
-    height: 300px;
+    width: 260px;
+    height: 220px;
 }
 
 .subtitulo-destaque,
@@ -143,13 +140,14 @@ img {
 
 .texto-destaque h1 {
     margin-top: 15px;
-    font-size: 48px;
+    font-size: 28px;
     line-height: 1.1;
 }
 
 .texto-destaque p {
     margin-top: 20px;
     color: var(--cinza);
+    font-size: 12px;
 }
 
 /* Títulos das seções */
@@ -162,7 +160,7 @@ img {
 .titulo-secao h2,
 .texto-secao h2,
 .contato h2 {
-    font-size: 34px;
+    font-size: 24px;
 }
 
 .titulo-secao p,
@@ -170,6 +168,7 @@ img {
 .contato p {
     margin-top: 10px;
     color: var(--cinza);
+    font-size: 12px;
 }
 
 /* Cartões de tipos */
@@ -179,8 +178,9 @@ img {
 }
 
 .grade-colecoes {
-    display: grid;
     gap: 20px;
+    display: flex;
+    flex-direction: row;
 }
 
 
@@ -200,8 +200,12 @@ img {
 
 .cartao-colecao img {
     width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+    flex-direction: row;
     height: 180px;
-    padding: 15px;
+    padding: 19px;
     object-fit: contain;
     background: var(--azul-claro);
 }
@@ -232,19 +236,17 @@ img {
 }
 
 .conteudo-secao {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
+    display: flex;
+    flex-direction: column;
     align-items: center;
     gap: 50px;
 }
 
-.secao-agua .imagem-secao {
-    order: 2;
-}
 
 .imagem-secao {
     display: flex;
-    place-items: center;
+    justify-content: center;
+    align-items: center;
     min-height: 300px;
     border-radius: 20px;
     background: var(--branco);
@@ -256,7 +258,7 @@ img {
     object-fit: contain;
 }
 
-.texto-secao p + p {
+.texto-secao p {
     margin-top: 15px;
 }
 
@@ -297,8 +299,8 @@ img {
 }
 
 .grade-dicas {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
+    display: flex;
+    flex-direction: row;
     gap: 25px;
 }
 
@@ -319,13 +321,14 @@ img {
     object-fit: contain;
 }
 
+
 .texto-dica {
     padding: 20px;
 }
 
 .texto-dica h3 {
     color: var(--azul-escuro);
-    font-family: "Playfair Display", Georgia, serif;
+    font-family:Georgia, serif;
     font-size: 21px;
 }
 
@@ -339,10 +342,13 @@ img {
 .contato {
     background: var(--azul-escuro);
     text-align: center;
+   
 }
 
 .contato h2 {
     color: var(--branco);
+    font-size: 16px;
+  
 }
 
 .contato p {
@@ -369,11 +375,12 @@ img {
 /* Rodapé */
 
 .rodape {
-    padding: 22px 0;
+    padding: 8px;
     background: #142940;
     color: var(--branco);
     font-size: 13px;
     text-align: center;
+    height: 40px
 }
 
 /* Responsividade */
@@ -387,15 +394,12 @@ img {
 
     .navegacao {
         width: 100%;
-        overflow-x: auto;
+       
     }
 
 }
 
 @media (max-width: 520px) {
-    .conteiner {
-        width: calc(100% - 28px);
-    }
 
     .secao,
     .colecoes,
@@ -407,10 +411,9 @@ img {
         font-size: 36px;
     }
 
-  
 
     .botoes-contato {
-        align-items: stretch;
+        align-items: center;
         flex-direction: column;
     }
 }
