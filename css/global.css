@@ -239,16 +239,12 @@ img {
     display: flex;
     flex: 1;
     flex-direction: column;
+    overflow: hidden; 
     border: 1px solid var(--borda);
     border-radius: var(--raio);
     background: var(--branco);
     text-align: center;
     box-shadow: var(--sombra-suave);
-}
-
-.cartao-colecao:hover {
-    border-color: var(--azul);
-    box-shadow: var(--sombra-media);
 }
 
 .cartao-colecao img {
@@ -257,6 +253,12 @@ img {
     padding: 22px;
     object-fit: contain;
     background: radial-gradient(circle at center, var(--branco), var(--azul-claro));
+    border-radius: var(--raio) var(--raio) 0 0; 
+}
+
+.cartao-colecao:hover {
+    border-color: var(--azul);
+    box-shadow: var(--sombra-media);
 }
 
 .cartao-colecao h3 {
@@ -363,19 +365,21 @@ img {
 
 .cartao-dica {
     flex: 1;
+    overflow: hidden; 
     border: 1px solid var(--borda);
     border-radius: var(--raio);
     background: var(--branco);
     box-shadow: var(--sombra-suave);
 }
 
+.imagem-dica {
+    background: radial-gradient(circle at center, #f8fdf8, #dff3df);
+    border-radius: var(--raio) var(--raio) 0 0; 
+}
+
 .cartao-dica:hover {
 
     box-shadow: var(--sombra-media);
-}
-
-.imagem-dica {
-    background: radial-gradient(circle at center, #f8fdf8, #dff3df);
 }
 
 .imagem-dica img {
