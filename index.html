@@ -1,7 +1,5 @@
-<!-- Apresentação inicial -->
 <!DOCTYPE html>
 <html lang="pt-BR">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -19,11 +17,9 @@
 
 <body>
 
-    <!-- Cabeçalho -->
     <header class="cabecalho">
         <div class="conteudo-cabecalho conteiner">
 
-            <!-- Logotipo -->
             <div class="conteiner-logotipo">
                 <a href="#inicio" class="logotipo" aria-label="Poké Busca - início">
                     <span class="marca-logotipo">◉</span>
@@ -31,18 +27,18 @@
                 </a>
             </div>
 
-            <!-- Botão do menu (aparece só em telas pequenas) -->
             <button class="botao-menu" id="botaoMenu" type="button" aria-label="Abrir menu" aria-expanded="false"
                 aria-controls="menuNavegacao">☰</button>
 
-            <!-- Menu de navegação -->
             <nav class="navegacao" id="menuNavegacao" aria-label="Navegação principal">
-                <a href="#fogo" data-tipo="fogo">Fogo</a>
-                <a href="#agua" data-tipo="agua">Água</a>
-                <a href="#planta" data-tipo="planta">Planta</a>
-                <a href="#terra" data-tipo="terra">Terra</a>
-                <a href="#eletrico" data-tipo="eletrico">Elétrico</a>
-                <a href="#psiquico" data-tipo="psiquico">Psíquico</a>
+                <a href="index.html" data-tipo="inicio">Início</a>
+                <a href="pages/fogo.html" data-tipo="fogo">Fogo</a>
+                <a href="pages/agua.html" data-tipo="agua">Água</a>
+                <a href="pages/planta.html" data-tipo="planta">Planta</a>
+                <a href="pages/terra.html" data-tipo="terra">Terra</a>
+                <a href="pages/eletrico.html" data-tipo="eletrico">Elétrico</a>
+                <a href="pages/psiquico.html" data-tipo="psiquico">Psíquico</a>
+                <a href="equipe.html" data-tipo="equipe">Nossa Equipe</a>
             </nav>
 
         </div>
@@ -50,7 +46,6 @@
 
     <main>
 
-        <!-- Banner principal -->
         <section class="destaque" id="inicio">
             <div class="conteiner conteudo-destaque">
 
@@ -62,25 +57,20 @@
                 <div class="texto-destaque">
                     <span class="subtitulo-destaque">POKE Busca</span>
 
-                    <h1>Apresentação da API</h1>
-                    <p>
-                        Este portal foi criado para mostrar, na prática, como uma aplicação web consome dados de uma API. Aqui você pode pesquisar e conhecer Pokémon, ver suas imagens, tipos, habilidades e estatísticas, tudo carregado em tempo real, sem que nenhuma informação esteja escrita manualmente no código.
-                        Mais do que uma Pokédex, o projeto é um laboratório de estudo: ele reúne os conceitos de requisições assíncronas, manipulação do DOM e construção de interfaces responsivas em um tema divertido e familiar.
+                    <h1>Portal Pokédex</h1>
+                    <p>Explore o universo Pokémon consumindo dados reais de uma API pública, descobrindo informações sobre diferentes espécies de Pokémon, suas características, habilidades, tipos, evoluções e muito mais.</p>
 
-                    </p>
-
-                    <a href="#tipos" class="botao-principal">Começar a explorar</a>
+                    <a href="#projeto" class="botao-principal">Começar a explorar</a>
                 </div>
             </div>
         </section>
 
-        <!-- Propósito do portal -->
         <section class="secao-clara secao" id="projeto">
             <div class="conteiner conteudo-secao">
 
-                <div class="imagem-secao">
-                    <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/479.png"
-                        alt="Rotom, representando o portal como um laboratório de estudo">
+                <div class="imagem-destaque">
+                    <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/94.png"
+                        alt="Gengar, representante do tipo Fantasma">
                 </div>
 
                 <div class="texto-secao">
@@ -101,65 +91,15 @@
             </div>
         </section>
 
-        <!-- Contextualização da PokéAPI -->
         <section class="secao-branca secao" id="pokeapi">
             <div class="conteiner">
 
                 <div class="titulo-secao">
-                    <h2>Descubra os Pokémons</h2>
-                    <p>Conheça características únicas de cada tipo elemental.</p>
-                </div>
-
-                <div class="grade-colecoes" id="gradeColecoes">
-
-                    <a class="cartao-colecao" href="#fogo">
-                        <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/6.png"
-                            alt="Charizard, Pokémon de Fogo">
-                        <h3>Pokémon de Fogo</h3>
-                        <p>Energia, calor e ataques poderosos.</p>
-                    </a>
-
-                    <a class="cartao-colecao" href="#agua">
-                        <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/9.png"
-                            alt="Blastoise, Pokémon de Água">
-                        <h3>Pokémon de Água</h3>
-                        <p>Resistência, fluidez e equilíbrio.</p>
-                    </a>
-
-                    <a class="cartao-colecao" href="#terra">
-                        <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/112.png"
-                            alt="Rhydon, Pokémon de Terra">
-                        <h3>Pokémon de Terra</h3>
-                        <p>Força, defesa e conexão com o ambiente.</p>
-                    </a>
-
-                    <a class="cartao-colecao" href="#plantas">
-                        <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/3.png"
-                            alt="Venusaur, Pokémon de Planta">
-                        <h3>Pokémon de Planta</h3>
-                        <p>Crescimento, estratégia e recuperação.</p>
-                    </a>
-
-                </div>
-
-            </div>
-
-        </section>
-
-        <!-- Seção de Fogo -->
-        <section class="secao-fogo secao" id="fogo">
-            <div class="conteiner conteudo-secao">
-                <div class="imagem-secao">
-                    <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/4.png"
-                        alt="Charmander, representante do tipo Fogo">
-                </div>
-
-                <div class="texto-secao">
-                    <h2>O que é a PokéAPI? </h2>
+                    <h2>O que é a PokéAPI?</h2>
                     <p>
-                        A PokéAPI é uma API pública e gratuita que reúne informações sobre o universo Pokémon: 
-                        espécies, tipos, habilidades, movimentos, evoluções e muito mais. Ela é a fonte de todos os dados exibidos neste portal.
-
+                        A PokéAPI é uma API pública e gratuita que reúne informações sobre o universo Pokémon:
+                        espécies, tipos, habilidades, movimentos, evoluções e muito mais. Ela é a fonte de
+                        todos os dados exibidos neste portal.
                     </p>
                 </div>
 
@@ -209,7 +149,6 @@
             </div>
         </section>
 
-        <!-- Tecnologias empregadas -->
         <section class="secao-suave secao" id="tecnologias">
             <div class="conteiner">
 
@@ -250,7 +189,6 @@
             </div>
         </section>
 
-        <!-- Navegação responsiva -->
         <section class="secao-clara secao secao-invertida" id="responsivo">
             <div class="conteiner conteudo-secao">
 
@@ -263,27 +201,24 @@
                     </p>
                 </div>
 
-                <div class="imagem-secao">
-                    <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/133.png"
-                        alt="Eevee, representando a adaptação a diferentes telas">
+                 <div class="imagem-destaque">
+                    <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/143.png"
+                        alt="Snorlax, representante do tipo Normal">
                 </div>
 
             </div>
         </section>
 
-        <!-- Chamada final -->
         <section class="contato secao" id="contato">
             <div class="conteiner conteudo-contato">
 
                 <h2>Dados fornecidos pela PokéAPI</h2>
 
-                <p>Conheça a API que alimenta o portal e veja como as requisições funcionam.</p>
+                <p>Explore o universo Pokémon consumindo dados reais de uma API pública, descobrindo informações sobre diferentes espécies de Pokémon, suas características, habilidades, tipos, evoluções e muito mais.</p>
 
                 <div class="botoes-contato">
-                    <a href="#colecoes" class="botao-principal">
-                        Começar a explorar
-                    </a>
-                    <a href="https://pokeapi.co/" target="_blank" rel="noopener noreferrer" class="botao-secundario">
+                    <a href="https://pokeapi.co/" target="_blank" rel="noopener noreferrer"
+                        class="botao-principal">
                         Conhecer a PokéAPI
                     </a>
                     <a href="#inicio" class="botao-secundario">
@@ -296,10 +231,14 @@
 
     </main>
 
-    <!-- Rodapé -->
     <footer class="rodape">
         <div class="conteiner">
-            <p> Projeto desenvolvido para fins educacionais · Dados fornecidos pela PokéAPI · Pokémon e seus personagens são marcas de seus respectivos proprietários.</p>
+            <p>2026 Poké Busca · Projeto desenvolvido para fins educacionais · Projeto Integrador</p>
+            <p>
+                Dados fornecidos pela <a href="https://pokeapi.co" target="_blank"
+                    rel="noopener noreferrer">PokéAPI</a>. Pokémon e seus personagens são marcas de seus
+                respectivos proprietários.
+            </p>
         </div>
     </footer>
 

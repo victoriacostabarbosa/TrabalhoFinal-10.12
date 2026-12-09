@@ -1,1 +1,232 @@
-// Cartas do elemento Planta/Grama
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tipo Planta | Poké Busca</title>
+    <meta name="description"
+        content="Conheça o tipo Planta no universo Pokémon: símbolo, características, vantagens, fraquezas e exemplos.">
+    <link rel="stylesheet" href="../css/global.css">
+    <link rel="stylesheet" href="../css/planta.css">
+    <link rel="stylesheet" href="../css/card.css">
+    <script src="../js/menu.js" defer></script>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="cabecalho">
+        <div class="conteudo-cabecalho conteiner">
+
+            <div class="conteiner-logotipo">
+                <a href="../index.html" class="logotipo" aria-label="Poké Busca - início">
+                    <span class="marca-logotipo">◉</span>
+                    <span class="texto-logotipo">POKE <strong>BUSCA</strong></span>
+                </a>
+            </div>
+
+            <button class="botao-menu" id="botaoMenu" type="button" aria-label="Abrir menu" aria-expanded="false"
+                aria-controls="menuNavegacao">☰</button>
+
+            <nav class="navegacao" id="menuNavegacao" aria-label="Navegação principal">
+                <a href="../index.html" data-tipo="inicio">Início</a>
+                <a href="fogo.html" data-tipo="fogo">Fogo</a>
+                <a href="agua.html" data-tipo="agua">Água</a>
+                <a href="planta.html" data-tipo="planta" aria-current="page">Planta</a>
+                <a href="terra.html" data-tipo="terra">Terra</a>
+                <a href="eletrico.html" data-tipo="eletrico">Elétrico</a>
+                <a href="psiquico.html" data-tipo="psiquico">Psíquico</a>
+                <a href="../equipe.html" data-tipo="inicio">Nossa Equipe</a>
+            </nav>
+
+        </div>
+    </header>
+
+    <main>
+
+        <section class="destaque destaque-planta" id="inicio">
+            <div class="conteiner conteudo-destaque">
+
+                <div class="simbolo-tipo">
+                    <img src="../img/planta.png"
+                        alt="Símbolo do tipo Planta">
+                </div>
+
+                <div class="texto-destaque">
+                    <span class="subtitulo-destaque etiqueta-planta">TIPO PLANTA</span>
+
+                    <h1>Elemento Planta</h1>
+                    <p>O tipo Planta representa a vegetação, a vida e o crescimento da natureza. Seu símbolo remete a uma
+                        folha, que traduz a vitalidade e a capacidade de regeneração dos Pokémon desse elemento.</p>
+
+                    <a href="#sobre" class="botao-principal botao-planta">Conhecer o elemento</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="secao-clara secao" id="sobre">
+            <div class="conteiner conteudo-secao">
+
+                <div class="imagem-destaque imagem-planta">
+                    <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1.png"
+                        alt="Bulbasaur, representante do tipo Planta">
+                </div>
+
+                <div class="texto-secao">
+                    <h2>Sobre o tipo Planta</h2>
+                    <p>
+                        Os Pokémon do tipo Planta costumam ser calmos e resistentes, com golpes que usam folhas,
+                        sementes, cipós e esporos. Eles vivem em florestas, jardins e campos, e muitos obtêm
+                        energia da luz do sol.
+                    </p>
+                    <p>
+                        Além do símbolo da folha, o elemento é associado à cor verde, que remete à vegetação
+                        e à natureza.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="secao-branca secao" id="relacoes">
+            <div class="conteiner">
+
+                <div class="titulo-secao">
+                    <h2>Vantagens e fraquezas</h2>
+                    <p>
+                        Cada tipo tem pontos fortes e fracos em batalha. Veja como o Planta se comporta
+                        diante dos outros elementos.
+                    </p>
+                </div>
+
+                <div class="grade-info">
+
+                    <article class="cartao-info cartao-planta">
+                        <span class="etiqueta-info">Ataque</span>
+                        <h3>Forte contra</h3>
+                        <ul class="lista-tipos">
+                            <li>Água</li>
+                            <li>Terra</li>
+                            <li>Pedra</li>
+                        </ul>
+                    </article>
+
+                    <article class="cartao-info cartao-planta">
+                        <span class="etiqueta-info">Ataque</span>
+                        <h3>Fraco contra</h3>
+                        <ul class="lista-tipos">
+                            <li>Fogo</li>
+                            <li>Gelo</li>
+                            <li>Veneno</li>
+                            <li>Voador</li>
+                            <li>Inseto</li>
+                        </ul>
+                    </article>
+
+                    <article class="cartao-info cartao-planta">
+                        <span class="etiqueta-info">Defesa</span>
+                        <h3>Resiste a</h3>
+                        <ul class="lista-tipos">
+                            <li>Água</li>
+                            <li>Elétrico</li>
+                            <li>Planta</li>
+                            <li>Terra</li>
+                        </ul>
+                    </article>
+
+                </div>
+
+            </div>
+        </section>
+
+        <section class="secao-suave secao" id="exemplos">
+            <div class="conteiner">
+
+                <div class="titulo-secao">
+                    <h2>Pokémon do tipo Planta</h2>
+                    <p>Alguns dos representantes mais conhecidos do elemento.</p>
+                </div>
+
+                <div class="grade-exemplos">
+
+                    <article class="cartao-pokemon">
+                        <div id="id" class="numero-id" data-numero="254"></div>
+                        <div id="nome" class="pokemon-nome"></div>
+                        <img id="imagem" class="imagem-pokemon" alt="Imagem do Pokémon">
+                        <div id="tipo" class="tipo-pokemon"></div>
+                        <div id="altura" class="altura-pokemon"></div>
+                        <div id="peso" class="peso-pokemon"></div>
+                    </article>
+
+                    <article class="cartao-pokemon">
+                        <div id="id" class="numero-id" data-numero="470"></div>
+                        <div id="nome" class="pokemon-nome"></div>
+                        <img id="imagem" class="imagem-pokemon" alt="Imagem do Pokémon">
+                        <div id="tipo" class="tipo-pokemon"></div>
+                        <div id="altura" class="altura-pokemon"></div>
+                        <div id="peso" class="peso-pokemon"></div>
+                    </article>
+
+                    <article class="cartao-pokemon">
+                        <div id="id" class="numero-id" data-numero="497"></div>
+                        <div id="nome" class="pokemon-nome"></div>
+                        <img id="imagem" class="imagem-pokemon" alt="Imagem do Pokémon">
+                        <div id="tipo" class="tipo-pokemon"></div>
+                        <div id="altura" class="altura-pokemon"></div>
+                        <div id="peso" class="peso-pokemon"></div>
+                    </article>
+
+                    <article class="cartao-pokemon">
+                        <div id="id" class="numero-id" data-numero="650"></div>
+                        <div id="nome" class="pokemon-nome"></div>
+                        <img id="imagem" class="imagem-pokemon" alt="Imagem do Pokémon">
+                        <div id="tipo" class="tipo-pokemon"></div>
+                        <div id="altura" class="altura-pokemon"></div>
+                        <div id="peso" class="peso-pokemon"></div>
+                    </article>
+
+                    <article class="cartao-pokemon">
+                        <div id="id" class="numero-id" data-numero="724"></div>
+                        <div id="nome" class="pokemon-nome"></div>
+                        <img id="imagem" class="imagem-pokemon" alt="Imagem do Pokémon">
+                        <div id="tipo" class="tipo-pokemon"></div>
+                        <div id="altura" class="altura-pokemon"></div>
+                        <div id="peso" class="peso-pokemon"></div>
+                    </article>
+
+                    <article class="cartao-pokemon">
+                        <div id="id" class="numero-id" data-numero="908"></div>
+                        <div id="nome" class="pokemon-nome"></div>
+                        <img id="imagem" class="imagem-pokemon" alt="Imagem do Pokémon">
+                        <div id="tipo" class="tipo-pokemon"></div>
+                        <div id="altura" class="altura-pokemon"></div>
+                        <div id="peso" class="peso-pokemon"></div>
+                    </article>
+
+
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="rodape">
+        <div class="conteiner">
+            <p>2026 Poké Busca · Projeto desenvolvido para fins educacionais · Projeto Integrador</p>
+            <p>
+                Dados fornecidos pela <a href="https://pokeapi.co" target="_blank"
+                    rel="noopener noreferrer">PokéAPI</a>. Pokémon e seus personagens são marcas de seus
+                respectivos proprietários.
+            </p>
+        </div>
+    </footer>
+
+    <script src="../js/api.js"></script>
+
+</body>
+
+</html>

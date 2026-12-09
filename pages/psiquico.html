@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tipo Psíquico | Poké Busca</title>
+    <meta name="description"
+        content="Conheça o tipo Psíquico no universo Pokémon: símbolo, características, vantagens, fraquezas e exemplos.">
+    <link rel="stylesheet" href="../css/global.css">
+    <link rel="stylesheet" href="../css/psiquico.css">
+    <link rel="stylesheet" href="../css/card.css">
+    <script src="../js/menu.js" defer></script>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="cabecalho">
+        <div class="conteudo-cabecalho conteiner">
+
+            <div class="conteiner-logotipo">
+                <a href="../index.html" class="logotipo" aria-label="Poké Busca - início">
+                    <span class="marca-logotipo">◉</span>
+                    <span class="texto-logotipo">POKE <strong>BUSCA</strong></span>
+                </a>
+            </div>
+
+            <button class="botao-menu" id="botaoMenu" type="button" aria-label="Abrir menu" aria-expanded="false"
+                aria-controls="menuNavegacao">☰</button>
+
+            <nav class="navegacao" id="menuNavegacao" aria-label="Navegação principal">
+                <a href="../index.html" data-tipo="inicio">Início</a>
+                <a href="fogo.html" data-tipo="fogo">Fogo</a>
+                <a href="agua.html" data-tipo="agua">Água</a>
+                <a href="planta.html" data-tipo="planta">Planta</a>
+                <a href="terra.html" data-tipo="terra">Terra</a>
+                <a href="eletrico.html" data-tipo="eletrico">Elétrico</a>
+                <a href="psiquico.html" data-tipo="psiquico" aria-current="page">Psíquico</a>
+                <a href="../equipe.html" data-tipo="inicio">Nossa Equipe</a>
+            </nav>
+
+        </div>
+    </header>
+
+    <main>
+
+        <section class="destaque destaque-psiquico" id="inicio">
+            <div class="conteiner conteudo-destaque">
+
+                <div class="simbolo-tipo">
+                    <img src="../img/psiquico.png"
+                        alt="Símbolo do tipo Psíquico">
+                </div>
+
+                <div class="texto-destaque">
+                    <span class="subtitulo-destaque etiqueta-psiquico">TIPO PSÍQUICO</span>
+
+                    <h1>Elemento Psíquico</h1>
+                    <p>O tipo Psíquico representa o poder da mente, a intuição e a energia mental. Seu símbolo remete a um
+                        olho, que traduz a percepção e os poderes sobrenaturais dos Pokémon desse elemento.</p>
+
+                    <a href="#sobre" class="botao-principal botao-psiquico">Conhecer o elemento</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="secao-clara secao" id="sobre">
+            <div class="conteiner conteudo-secao">
+
+                <div class="imagem-destaque imagem-psiquico">
+                    <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/151.png"
+                        alt="Mew, representante do tipo Psíquico">
+                </div>
+
+                <div class="texto-secao">
+                    <h2>Sobre o tipo Psíquico</h2>
+                    <p>
+                        Os Pokémon do tipo Psíquico costumam ser inteligentes e misteriosos, com golpes que usam
+                        telecinese, telepatia e ilusões. Muitos conseguem mover objetos com a mente, prever
+                        ataques e se comunicar sem palavras.
+                    </p>
+                    <p>
+                        Além do símbolo do olho, o elemento é associado às cores roxa e rosa, que remetem ao
+                        mistério e à energia mental.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="secao-branca secao" id="relacoes">
+            <div class="conteiner">
+
+                <div class="titulo-secao">
+                    <h2>Vantagens e fraquezas</h2>
+                    <p>
+                        Cada tipo tem pontos fortes e fracos em batalha. Veja como o Psíquico se comporta
+                        diante dos outros elementos.
+                    </p>
+                </div>
+
+                <div class="grade-info">
+
+                    <article class="cartao-info cartao-psiquico">
+                        <span class="etiqueta-info">Ataque</span>
+                        <h3>Forte contra</h3>
+                        <ul class="lista-tipos">
+                            <li>Lutador</li>
+                            <li>Veneno</li>
+                        </ul>
+                    </article>
+
+                    <article class="cartao-info cartao-psiquico">
+                        <span class="etiqueta-info">Ataque</span>
+                        <h3>Fraco contra</h3>
+                        <ul class="lista-tipos">
+                            <li>Inseto</li>
+                            <li>Fantasma</li>
+                            <li>Sombrio</li>
+                        </ul>
+                    </article>
+
+                    <article class="cartao-info cartao-psiquico">
+                        <span class="etiqueta-info">Defesa</span>
+                        <h3>Resiste a</h3>
+                        <ul class="lista-tipos">
+                            <li>Lutador</li>
+                            <li>Psíquico</li>
+                        </ul>
+                    </article>
+
+                </div>
+
+            </div>
+        </section>
+
+        <section class="secao-suave secao" id="exemplos">
+            <div class="conteiner">
+
+                <div class="titulo-secao">
+                    <h2>Pokémon do tipo Psíquico</h2>
+                    <p>Alguns dos representantes mais conhecidos do elemento.</p>
+                </div>
+
+                 <div class="grade-exemplos">
+
+                    <article class="cartao-pokemon">
+                        <div id="id" class="numero-id" data-numero="65"></div>
+                        <div id="nome" class="pokemon-nome"></div>
+                        <img id="imagem" class="imagem-pokemon" alt="Imagem do Pokémon">
+                        <div id="tipo" class="tipo-pokemon"></div>
+                        <div id="altura" class="altura-pokemon"></div>
+                        <div id="peso" class="peso-pokemon"></div>
+                    </article>
+
+                    <article class="cartao-pokemon">
+                        <div id="id" class="numero-id" data-numero="150"></div>
+                        <div id="nome" class="pokemon-nome"></div>
+                        <img id="imagem" class="imagem-pokemon" alt="Imagem do Pokémon">
+                        <div id="tipo" class="tipo-pokemon"></div>
+                        <div id="altura" class="altura-pokemon"></div>
+                        <div id="peso" class="peso-pokemon"></div>
+                    </article>
+
+                    <article class="cartao-pokemon">
+                        <div id="id" class="numero-id" data-numero="196"></div>
+                        <div id="nome" class="pokemon-nome"></div>
+                        <img id="imagem" class="imagem-pokemon" alt="Imagem do Pokémon">
+                        <div id="tipo" class="tipo-pokemon"></div>
+                        <div id="altura" class="altura-pokemon"></div>
+                        <div id="peso" class="peso-pokemon"></div>
+                    </article>
+
+                    <article class="cartao-pokemon">
+                        <div id="id" class="numero-id" data-numero="249"></div>
+                        <div id="nome" class="pokemon-nome"></div>
+                        <img id="imagem" class="imagem-pokemon" alt="Imagem do Pokémon">
+                        <div id="tipo" class="tipo-pokemon"></div>
+                        <div id="altura" class="altura-pokemon"></div>
+                        <div id="peso" class="peso-pokemon"></div>
+                    </article>
+
+                    <article class="cartao-pokemon">
+                        <div id="id" class="numero-id" data-numero="282"></div>
+                        <div id="nome" class="pokemon-nome"></div>
+                        <img id="imagem" class="imagem-pokemon" alt="Imagem do Pokémon">
+                        <div id="tipo" class="tipo-pokemon"></div>
+                        <div id="altura" class="altura-pokemon"></div>
+                        <div id="peso" class="peso-pokemon"></div>
+                    </article>
+
+                    <article class="cartao-pokemon">
+                        <div id="id" class="numero-id" data-numero="576"></div>
+                        <div id="nome" class="pokemon-nome"></div>
+                        <img id="imagem" class="imagem-pokemon" alt="Imagem do Pokémon">
+                        <div id="tipo" class="tipo-pokemon"></div>
+                        <div id="altura" class="altura-pokemon"></div>
+                        <div id="peso" class="peso-pokemon"></div>
+                    </article>
+
+
+                </div>
+                
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="rodape">
+        <div class="conteiner">
+            <p>2026 Poké Busca · Projeto desenvolvido para fins educacionais · Projeto Integrador</p>
+            <p>
+                Dados fornecidos pela <a href="https://pokeapi.co" target="_blank"
+                    rel="noopener noreferrer">PokéAPI</a>. Pokémon e seus personagens são marcas de seus
+                respectivos proprietários.
+            </p>
+        </div>
+    </footer>
+
+    <script src="../js/api.js"></script>
+
+</body>
+
+</html>
