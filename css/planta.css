@@ -29,7 +29,7 @@
     border-radius: 50%;         /* 50% transforma o quadrado em círculo */
     background: radial-gradient(circle, #d3eedb 0%, var(--planta) 100%);  /* degradê do centro (verde bem claro) para a borda (verde) */
     box-shadow: 0 12px 30px rgba(63, 155, 92, 0.3);   /* sombra suave embaixo do círculo */
-    line-height: 1;             /* altura de linha mínima, para não sobrar espaço ao redor de um emoji ou imagem */
+
 }
 
 /* A imagem (símbolo) dentro do círculo */
@@ -81,12 +81,7 @@
     color: var(--planta-escuro);       /* verde escuro */
 }
 
-/* O traço colorido que fica embaixo de cada um desses títulos */
-#sobre .texto-secao h2::after,
-#relacoes .titulo-secao h2::after,
-#exemplos .titulo-secao h2::after {
-    background: linear-gradient(90deg, var(--planta-forte), var(--amarelo));   /* degradê da esquerda (verde) para a direita (amarelo) */
-}
+
 
 /* ===== CARTÕES DE VANTAGENS E FRAQUEZAS ===== */
 
