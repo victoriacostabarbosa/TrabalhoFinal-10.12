@@ -1,75 +1,57 @@
-
 :root {
-    --eletrico: #ffe082;          /* cor principal (amarelo claro) */
-    --eletrico-forte: #b8860b;    /* tom mais forte (dourado escuro), usado em destaques e sombras */
-    --eletrico-escuro: #5c4810;   /* tom bem escuro (marrom-amarelado), usado em textos e títulos */
-    --eletrico-claro: #fff8e1;    /* tom quase branco, usado em fundos suaves */
+    --eletrico: #ffe082;
+    --eletrico-forte: #b8860b;
+    --eletrico-escuro: #5c4810;
+    --eletrico-claro: #fff8e1;
 }
 
-/* ===== FAIXA DO TOPO (primeira faixa da página) =====
-   ATENÇÃO: aqui o seletor é ".destaque" (genérico), e não ".destaque-eletrico".
-   Isso redefine o ".destaque" do global.css, mas só nesta página, porque só ela carrega este arquivo. */
 .destaque {
-    padding: 150px 0 100px;    /* espaço interno: 150px em cima (para não ficar sob a barra fixa), 100px embaixo */
-    background:                /* fundo feito de 3 camadas sobrepostas: */
-        radial-gradient(circle at 15% 20%, rgba(255, 224, 130, 0.4), transparent 40%),  /* mancha amarela clara no canto superior esquerdo */
-        radial-gradient(circle at 85% 80%, rgba(184, 134, 11, 0.2), transparent 45%),   /* mancha dourada no canto inferior direito */
-        linear-gradient(135deg, var(--eletrico-claro), var(--branco), #fffbea);         /* degradê diagonal de amarelo claro a branco a creme */
+    padding: 150px 0 100px;
+    background:
+        radial-gradient(circle at 15% 20%, rgba(255, 224, 130, 0.4), transparent 40%),
+        radial-gradient(circle at 85% 80%, rgba(184, 134, 11, 0.2), transparent 45%),
+        linear-gradient(135deg, var(--eletrico-claro), var(--branco), #fffbea);
 }
 
-/* ===== CÍRCULO DO SÍMBOLO DO TIPO =====
-   O círculo amarelo onde fica a imagem do raio, à esquerda do título */
 .simbolo-tipo {
-    display: flex;              /* permite centralizar a imagem dentro */
-    flex-shrink: 0;             /* impede que o círculo seja espremido em telas estreitas */
-    align-items: center;        /* centraliza a imagem na vertical */
-    justify-content: center;    /* centraliza a imagem na horizontal */
-    width: 280px;               /* largura do círculo */
-    height: 280px;              /* altura do círculo (igual à largura) */
-    border: 6px solid var(--branco);   /* borda branca de 6px */
-    border-radius: 50%;         /* 50% transforma o quadrado em círculo */
-    background: radial-gradient(circle, #fff0b3, var(--eletrico));   /* degradê do centro (amarelo bem claro) para a borda (amarelo) */
-    box-shadow: 0 12px 30px rgba(184, 134, 11, 0.3);                 /* sombra suave embaixo do círculo */
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    width: 280px;
+    height: 280px;
+    border: 6px solid var(--branco);
+    border-radius: 50%;
+    background: radial-gradient(circle, #fff0b3, var(--eletrico));
+    box-shadow: 0 12px 30px rgba(184, 134, 11, 0.3);
 }
 
-/* A imagem (símbolo) dentro do círculo */
 .simbolo-tipo img {
     width: 240px;
     height: 240px;
-    object-fit: contain;        /* mostra a imagem inteira, sem cortar nem distorcer */
+    object-fit: contain;
 }
 
-/* ===== ETIQUETAS =====
-   Vale para a etiqueta "TIPO ELÉTRICO" (.subtitulo-destaque)
-   e para as etiquetas pequenas dos cartões, como "Ataque" e "Defesa" (.etiqueta-info) */
 .subtitulo-destaque,
 .etiqueta-info {
-    background: var(--eletrico-claro);   /* fundo amarelo bem claro */
-    color: var(--eletrico-forte);        /* texto dourado escuro */
+    background: var(--eletrico-claro);
+    color: var(--eletrico-forte);
 }
 
-/* ===== BOTÃO "Conhecer o elemento" =====
-   Seletor genérico: vale para todo .botao-principal desta página */
 .botao-principal {
-    color: var(--eletrico-escuro);                                                  /* texto marrom escuro (o branco padrão ficaria ruim sobre amarelo) */
-    background: linear-gradient(135deg, var(--eletrico), var(--eletrico-forte));    /* degradê diagonal de amarelo a dourado */
-    box-shadow: 0 6px 16px rgba(184, 134, 11, 0.35);                                /* sombra dourada */
+    color: var(--eletrico-escuro);
+    background: linear-gradient(135deg, var(--eletrico), var(--eletrico-forte));
+    box-shadow: 0 6px 16px rgba(184, 134, 11, 0.35);
 }
 
-/* Quando o mouse passa por cima: a sombra cresce */
 .botao-principal:hover {
     box-shadow: 0 10px 22px rgba(184, 134, 11, 0.45);
 }
 
-/* ===== CÍRCULO ATRÁS DA IMAGEM DO POKÉMON (faixa "Sobre o tipo") ===== */
 .imagem-destaque {
-    background: radial-gradient(circle, var(--branco) 55%, var(--eletrico-claro));   /* branco no centro, amarelo claro na borda */
+    background: radial-gradient(circle, var(--branco) 55%, var(--eletrico-claro));
 }
 
-/* ===== TÍTULOS =====
-   Pinta de marrom escuro todos estes títulos:
-   h1 da faixa do topo, h2 de cada faixa e h3 dos cartões.
-   (.cartao-exemplo não existe no HTML; esse seletor não tem efeito.) */
 .texto-destaque h1,
 .titulo-secao h2,
 .texto-secao h2,
@@ -78,62 +60,52 @@
     color: var(--eletrico-escuro);
 }
 
-/* ===== TRAÇO COLORIDO EMBAIXO DOS TÍTULOS =====
-   O "#" seleciona pelo id das faixas: #sobre, #relacoes e #exemplos */
 #sobre .texto-secao h2::after,
 #relacoes .titulo-secao h2::after,
 #exemplos .titulo-secao h2::after {
-    background: linear-gradient(90deg, var(--eletrico-forte), var(--amarelo));   /* degradê da esquerda (dourado) para a direita (amarelo) */
+    background: linear-gradient(90deg, var(--eletrico-forte), var(--amarelo));
 }
 
-/* ===== CARTÕES: BORDA AO PASSAR O MOUSE =====
-   (.cartao-exemplo não existe no HTML; esse seletor não tem efeito.) */
 .cartao-info:hover,
 .cartao-exemplo:hover {
-    border-color: var(--eletrico);    /* a borda do cartão fica amarela */
+    border-color: var(--eletrico);
 }
 
-/* ===== LISTA DE TIPOS ===== */
 .lista-tipos {
-    display: flex;           /* coloca os itens lado a lado */
-    flex-wrap: wrap;         /* quando faltar espaço, o item vai para a linha de baixo */
-    gap: 8px;                /* espaço de 8px entre os itens */
-    margin-top: 16px;        /* espaço acima da lista */
-    list-style: none;        /* remove as bolinhas padrão da lista */
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 16px;
+    list-style: none;
 }
 
-/* Cada item da lista vira uma "pílula" colorida */
 .lista-tipos li {
-    padding: 4px 14px;                  /* espaço interno: 4px em cima/embaixo, 14px nas laterais */
-    border-radius: 20px;                /* cantos bem arredondados */
-    background: var(--eletrico);        /* fundo amarelo */
-    color: var(--eletrico-escuro);      /* texto marrom escuro */
+    padding: 4px 14px;
+    border-radius: 20px;
+    background: var(--eletrico);
+    color: var(--eletrico-escuro);
     font-size: 14px;
-    font-weight: 600;                   /* semi-negrito */
+    font-weight: 600;
 }
 
-
-
-/* Tablet (até 960px): menos espaço na faixa do topo */
 @media (max-width: 960px) {
     .destaque {
         padding: 130px 0 70px;
     }
 }
 
-/* Celular (até 520px): reduz espaços e tamanhos */
 @media (max-width: 520px) {
     .destaque {
-        padding: 110px 0 55px;       /* ainda menos espaço na faixa */
+        padding: 150px 0 55px;
     }
 
     .simbolo-tipo {
-        width: 210px;                /* círculo menor */
+        width: 210px;
         height: 210px;
     }
 
     .simbolo-tipo img {
-        width: 160px;                /* símbolo menor dentro do círculo */
+        width: 160px;
         height: 160px;
     }
 }
