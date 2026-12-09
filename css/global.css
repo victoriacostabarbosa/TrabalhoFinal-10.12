@@ -21,10 +21,6 @@
     padding: 0;
 }
 
-html {
-    scroll-behavior: smooth;
-    scroll-padding-top: 80px;
-}
 
 body {
     background: var(--fundo);
@@ -151,14 +147,6 @@ code {
 
 .botao-menu:hover {
     background: var(--azul-claro);
-}
-
-.botao-menu:focus-visible,
-.navegacao a:focus-visible,
-.botao-principal:focus-visible,
-.botao-secundario:focus-visible {
-    outline: 3px solid var(--amarelo);
-    outline-offset: 2px;
 }
 
 .destaque {
