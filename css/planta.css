@@ -1,0 +1,125 @@
+:root {
+    --planta: #81c995;
+    --planta-forte: #3f9b5c;
+    --planta-escuro: #194d2b;
+    --planta-claro: #eaf6ee;
+}
+
+.destaque-planta {
+    padding: 150px 0 100px;
+    background:
+        radial-gradient(circle at 15% 20%, rgba(129, 201, 149, 0.40), transparent 40%),
+        radial-gradient(circle at 85% 80%, rgba(63, 155, 92, 0.20), transparent 45%),
+        linear-gradient(135deg, var(--planta-claro), var(--branco), #f6fbd9);
+}
+
+.simbolo-tipo {
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    width: 280px;
+    height: 280px;
+    border: 6px solid var(--branco);
+    border-radius: 50%;
+    background: radial-gradient(circle, #d3eedb 0%, var(--planta) 100%);
+    box-shadow: 0 12px 30px rgba(63, 155, 92, 0.3);
+    line-height: 1;
+}
+
+.simbolo-tipo img {
+    width: 240px;
+    height: 240px;
+    object-fit: contain;
+}
+
+.simbolo-alternativo {
+    font-size: 130px;
+}
+
+.etiqueta-planta {
+    background: var(--planta-claro);
+    color: var(--planta-forte);
+}
+
+.destaque-planta h1 {
+    color: var(--planta-escuro);
+}
+
+.botao-planta {
+    background: linear-gradient(135deg, var(--planta), var(--planta-forte));
+    box-shadow: 0 6px 16px rgba(63, 155, 92, 0.35);
+}
+
+.botao-planta:hover {
+    box-shadow: 0 10px 22px rgba(63, 155, 92, 0.45);
+}
+
+.imagem-planta {
+    background: radial-gradient(circle, var(--branco) 55%, var(--planta-claro));
+}
+
+#sobre .texto-secao h2,
+#relacoes .titulo-secao h2,
+#exemplos .titulo-secao h2 {
+    color: var(--planta-escuro);
+}
+
+#sobre .texto-secao h2::after,
+#relacoes .titulo-secao h2::after,
+#exemplos .titulo-secao h2::after {
+    background: linear-gradient(90deg, var(--planta-forte), var(--amarelo));
+}
+
+.cartao-planta:hover {
+    border-color: var(--planta);
+}
+
+.cartao-planta .etiqueta-info {
+    background: var(--planta-claro);
+    color: var(--planta-forte);
+}
+
+.cartao-planta h3 {
+    color: var(--planta-escuro);
+}
+
+.lista-tipos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 16px;
+    list-style: none;
+}
+
+.lista-tipos li {
+    padding: 4px 14px;
+    border-radius: 20px;
+    background: var(--planta);
+    color: var(--planta-escuro);
+    font-size: 14px;
+    font-weight: 600;
+}
+
+@media (max-width: 960px) {
+    .destaque-planta {
+        padding: 130px 0 70px;
+    }
+}
+
+@media (max-width: 520px) {
+    .destaque-planta {
+        padding: 110px 0 55px;
+    }
+
+    .simbolo-tipo {
+        width: 210px;
+        height: 210px;
+    }
+
+    .simbolo-tipo img {
+        width: 160px;
+        height: 160px;
+    }
+
+}

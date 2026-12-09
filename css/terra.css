@@ -1,0 +1,125 @@
+:root {
+    --terra: #c9a477;
+    --terra-forte: #a8773f;
+    --terra-escuro: #513719;
+    --terra-claro: #f6eee3;
+}
+
+.destaque-terra {
+    padding: 150px 0 100px;
+    background:
+        radial-gradient(circle at 15% 20%, rgba(201, 164, 119, 0.40), transparent 40%),
+        radial-gradient(circle at 85% 80%, rgba(168, 119, 63, 0.20), transparent 45%),
+        linear-gradient(135deg, var(--terra-claro), var(--branco), #fff7dc);
+}
+
+.simbolo-tipo {
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    width: 280px;
+    height: 280px;
+    border: 6px solid var(--branco);
+    border-radius: 50%;
+    background: radial-gradient(circle, #ecdcc6 0%, var(--terra) 100%);
+    box-shadow: 0 12px 30px rgba(168, 119, 63, 0.3);
+    line-height: 1;
+}
+
+.simbolo-tipo img {
+    width: 240px;
+    height: 240px;
+    object-fit: contain;
+}
+
+.simbolo-alternativo {
+    font-size: 130px;
+}
+
+.etiqueta-terra {
+    background: var(--terra-claro);
+    color: var(--terra-forte);
+}
+
+.destaque-terra h1 {
+    color: var(--terra-escuro);
+}
+
+.botao-terra {
+    background: linear-gradient(135deg, var(--terra), var(--terra-forte));
+    box-shadow: 0 6px 16px rgba(168, 119, 63, 0.35);
+}
+
+.botao-terra:hover {
+    box-shadow: 0 10px 22px rgba(168, 119, 63, 0.45);
+}
+
+.imagem-terra {
+    background: radial-gradient(circle, var(--branco) 55%, var(--terra-claro));
+}
+
+#sobre .texto-secao h2,
+#relacoes .titulo-secao h2,
+#exemplos .titulo-secao h2 {
+    color: var(--terra-escuro);
+}
+
+#sobre .texto-secao h2::after,
+#relacoes .titulo-secao h2::after,
+#exemplos .titulo-secao h2::after {
+    background: linear-gradient(90deg, var(--terra-escuro), var(--amarelo));
+}
+
+.cartao-terra:hover {
+    border-color: var(--terra);
+}
+
+.cartao-terra .etiqueta-info {
+    background: var(--terra-claro);
+    color: var(--terra-forte);
+}
+
+.cartao-terra h3 {
+    color: var(--terra-escuro);
+}
+
+.lista-tipos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 16px;
+    list-style: none;
+}
+
+.lista-tipos li {
+    padding: 4px 14px;
+    border-radius: 20px;
+    background: var(--terra);
+    color: var(--terra-escuro);
+    font-size: 14px;
+    font-weight: 600;
+}
+
+@media (max-width: 960px) {
+    .destaque-terra {
+        padding: 130px 0 70px;
+    }
+}
+
+@media (max-width: 520px) {
+    .destaque-terra {
+        padding: 110px 0 55px;
+    }
+
+    .simbolo-tipo {
+        width: 210px;
+        height: 210px;
+    }
+
+    .simbolo-tipo img {
+        width: 160px;
+        height: 160px;
+    }
+
+}
