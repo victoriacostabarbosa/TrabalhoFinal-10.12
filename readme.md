@@ -39,43 +39,43 @@ O objetivo principal do Poke Busca será unir informações sobre cada Pokémon 
 
 # Estrutura de Páginas
 
-TrabalhoFinal-10.12/
-├── .vscode/
-│  └── settings.json
-├── css/
-│ ├── agua.css
-│ ├── card.css
-│ ├── eletrico.css
-│ ├── fogo.css
-│ ├── global.css
-│ ├── planta.css
-│ ├── psiquico.css
-│ └── terra.css
-├── img/
-│ ├── agua.png
-│ ├── eletrico.png
-│ ├── fogo.png
-│ ├── gabrielle.png
-│ ├── galico.png
-│ ├── jose.png
-│ ├── larissa.png
-│ ├── logo-codeforge.png
-│ ├── planta.png
-│ ├── psiquico.png
-│ ├── terra.png
-│ └── vic.png
-├── js/
-│ ├── api.js
-│ └── menu.js
-├── pages/
-│ ├── agua.html
-│ ├── eletrico.html
-│ ├── fogo.html
-│ ├── planta.html
-│ ├── psiquico.html
-│ └── terra.html
-├── equipe.html
-├── index.html
-├── pokemon.txt
-└── readme.md
+TrabalhoFinal-10.12/<br>
+├── .vscode/<br>
+│  └── settings.json<br>
+├── css/<br>
+│ ├── agua.css<br>
+│ ├── card.css<br>
+│ ├── eletrico.css<br>
+│ ├── fogo.<br>
+│ ├── global.css<br>
+│ ├── planta.css<br>
+│ ├── psiquico.css<br>
+│ └── terra.css<br>
+├── img/<br>
+│ ├── agua.png<br>
+│ ├── eletrico.png<br>
+│ ├── fogo.png<br>
+│ ├── gabrielle.png<br>
+│ ├── galico.png<br>
+│ ├── jose.png<br>
+│ ├── larissa.png<br>
+│ ├── logo-codeforge.png<br>
+│ ├── planta.png<br>
+│ ├── psiquico.png<br>
+│ ├── terra.png<br>
+│ └── vic.png<br>
+├── js/<br>
+│ ├── api.js<br>
+│ └── menu.js<br>
+├── pages/<br>
+│ ├── agua.html<br>
+│ ├── eletrico.html<br>
+│ ├── fogo.html<br>
+│ ├── planta.html<br>
+│ ├── psiquico.html<br>
+│ └── terra.html<br>
+├── equipe.html<br>
+├── index.html<br>
+├── pokemon.txt<br>
+└── readme.md<br>
 
