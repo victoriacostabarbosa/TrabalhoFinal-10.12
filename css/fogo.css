@@ -1,125 +1,152 @@
+
 :root {
-    --fogo: #ff9b70;
-    --fogo-forte: #e8542a;
-    --fogo-escuro: #5c2815;
-    --fogo-claro: #fff0e8;
+    --fogo: #ff9b70;          /* cor principal (laranja claro) */
+    --fogo-forte: #e8542a;    /* tom mais forte (vermelho-alaranjado), usado em destaques e sombras */
+    --fogo-escuro: #5c2815;   /* tom bem escuro (marrom-avermelhado), usado em textos e títulos */
+    --fogo-claro: #fff0e8;    /* tom quase branco, usado em fundos suaves */
 }
 
 
+/* ===== FAIXA DO TOPO (primeira faixa da página) =====
+   Usada junto com a classe "destaque" do global.css */
 .destaque-fogo {
-    padding: 150px 0 100px;
-    background:
-        radial-gradient(circle at 15% 20%, rgba(255, 155, 112, 0.35), transparent 40%),
-        radial-gradient(circle at 85% 80%, rgba(232, 84, 42, 0.18), transparent 45%),
-        linear-gradient(135deg, var(--fogo-claro), var(--branco), #fff7dc);
+    padding: 150px 0 100px;    /* espaço interno: 150px em cima (para não ficar sob a barra fixa), 100px embaixo */
+    background:                /* fundo feito de 3 camadas sobrepostas: */
+        radial-gradient(circle at 15% 20%, rgba(255, 155, 112, 0.35), transparent 40%),  /* mancha laranja clara no canto superior esquerdo */
+        radial-gradient(circle at 85% 80%, rgba(232, 84, 42, 0.18), transparent 45%),    /* mancha vermelha no canto inferior direito */
+        linear-gradient(135deg, var(--fogo-claro), var(--branco), #fff7dc);              /* degradê diagonal de laranja claro a branco a creme */
 }
 
+/* ===== CÍRCULO DO SÍMBOLO DO TIPO =====
+   O círculo laranja onde fica a imagem da chama, à esquerda do título */
 .simbolo-tipo {
-    display: flex;
-    flex-shrink: 0;
-    align-items: center;
-    justify-content: center;
-    width: 280px;
-    height: 280px;
-    border: 6px solid var(--branco);
-    border-radius: 50%;
-    background: radial-gradient(circle, #ffd9c4 0%, var(--fogo) 100%);
-    box-shadow: 0 12px 30px rgba(232, 84, 42, 0.3);
-    line-height: 1;
+    display: flex;              /* permite centralizar a imagem dentro */
+    flex-shrink: 0;             /* impede que o círculo seja espremido em telas estreitas */
+    align-items: center;        /* centraliza a imagem na vertical */
+    justify-content: center;    /* centraliza a imagem na horizontal */
+    width: 280px;               /* largura do círculo */
+    height: 280px;              /* altura do círculo (igual à largura) */
+    border: 6px solid var(--branco);   /* borda branca de 6px */
+    border-radius: 50%;         /* 50% transforma o quadrado em círculo */
+    background: radial-gradient(circle, #ffd9c4 0%, var(--fogo) 100%);  /* degradê do centro (pêssego) para a borda (laranja) */
+    box-shadow: 0 12px 30px rgba(232, 84, 42, 0.3);   /* sombra suave embaixo do círculo */
+    line-height: 1;             /* altura de linha mínima, para não sobrar espaço ao redor de um emoji ou imagem */
 }
 
+/* A imagem (símbolo) dentro do círculo */
 .simbolo-tipo img {
     width: 240px;
     height: 240px;
-    object-fit: contain;
+    object-fit: contain;        /* mostra a imagem inteira, sem cortar nem distorcer */
 }
 
+/* Tamanho de um emoji usado no lugar da imagem.
+   (Não é usado no HTML atual.) */
 .simbolo-alternativo {
     font-size: 130px;
 }
 
+/* ===== ETIQUETA "TIPO FOGO" ===== */
 .etiqueta-fogo {
-    background: var(--fogo-claro);
-    color: var(--fogo-forte);
+    background: var(--fogo-claro);   /* fundo laranja bem claro */
+    color: var(--fogo-forte);        /* texto vermelho-alaranjado */
 }
 
+/* ===== TÍTULO PRINCIPAL (h1) da faixa do topo ===== */
 .destaque-fogo h1 {
-    color: var(--fogo-escuro);
+    color: var(--fogo-escuro);       /* marrom-avermelhado escuro */
 }
 
+/* ===== BOTÃO "Conhecer o elemento" ===== */
 .botao-fogo {
-    background: linear-gradient(135deg, var(--fogo), var(--fogo-forte));
-    box-shadow: 0 6px 16px rgba(232, 84, 42, 0.35);
+    background: linear-gradient(135deg, var(--fogo), var(--fogo-forte));   /* degradê diagonal de laranja a vermelho-alaranjado */
+    box-shadow: 0 6px 16px rgba(232, 84, 42, 0.35);                        /* sombra avermelhada */
 }
 
+/* Quando o mouse passa por cima: a sombra cresce */
 .botao-fogo:hover {
     box-shadow: 0 10px 22px rgba(232, 84, 42, 0.45);
 }
 
+/* ===== CÍRCULO ATRÁS DA IMAGEM DO POKÉMON (faixa "Sobre o tipo") ===== */
 .imagem-fogo {
-    background: radial-gradient(circle, var(--branco) 55%, var(--fogo-claro));
+    background: radial-gradient(circle, var(--branco) 55%, var(--fogo-claro));   /* branco no centro, laranja claro na borda */
 }
 
+/* ===== TÍTULOS DAS 3 FAIXAS =====
+   O "#" seleciona pelo id. Pinta os títulos h2 de:
+   #sobre (Sobre o tipo), #relacoes (Vantagens e fraquezas) e #exemplos (Pokémon do tipo) */
 #sobre .texto-secao h2,
 #relacoes .titulo-secao h2,
 #exemplos .titulo-secao h2 {
-    color: var(--fogo-escuro);
+    color: var(--fogo-escuro);       /* marrom-avermelhado escuro */
 }
 
+/* O traço colorido que fica embaixo de cada um desses títulos */
 #sobre .texto-secao h2::after,
 #relacoes .titulo-secao h2::after,
 #exemplos .titulo-secao h2::after {
-    background: linear-gradient(90deg, var(--fogo-forte), var(--amarelo));
+    background: linear-gradient(90deg, var(--fogo-forte), var(--amarelo));   /* degradê da esquerda (vermelho-alaranjado) para a direita (amarelo) */
 }
 
+/* ===== CARTÕES DE VANTAGENS E FRAQUEZAS ===== */
+
+/* Ao passar o mouse, a borda do cartão fica laranja */
 .cartao-fogo:hover {
     border-color: var(--fogo);
 }
 
+/* A etiqueta pequena do cartão ("Ataque", "Defesa") */
 .cartao-fogo .etiqueta-info {
     background: var(--fogo-claro);
     color: var(--fogo-forte);
 }
 
+/* O título do cartão ("Forte contra", "Fraco contra", "Resiste a") */
 .cartao-fogo h3 {
     color: var(--fogo-escuro);
 }
 
+/* ===== LISTA DE TIPOS (Planta, Gelo, Inseto, Aço...) ===== */
 .lista-tipos {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
-    margin-top: 16px;
-    list-style: none;
+    display: flex;           /* coloca os itens lado a lado */
+    flex-wrap: wrap;         /* quando faltar espaço, o item vai para a linha de baixo */
+    gap: 8px;                /* espaço de 8px entre os itens */
+    margin-top: 16px;        /* espaço acima da lista */
+    list-style: none;        /* remove as bolinhas padrão da lista */
 }
 
+/* Cada item da lista vira uma "pílula" colorida */
 .lista-tipos li {
-    padding: 4px 14px;
-    border-radius: 20px;
-    background: var(--fogo);
-    color: var(--fogo-escuro);
+    padding: 4px 14px;               /* espaço interno: 4px em cima/embaixo, 14px nas laterais */
+    border-radius: 20px;             /* cantos bem arredondados */
+    background: var(--fogo);         /* fundo laranja */
+    color: var(--fogo-escuro);       /* texto marrom-avermelhado escuro */
     font-size: 14px;
-    font-weight: 600;
+    font-weight: 600;                /* semi-negrito */
 }
 
+
+/* Tablet (até 960px): menos espaço na faixa do topo */
 @media (max-width: 960px) {
     .destaque-fogo {
         padding: 130px 0 70px;
     }
 }
 
+/* Celular (até 520px): reduz espaços e tamanhos */
 @media (max-width: 520px) {
     .destaque-fogo {
-        padding: 110px 0 55px;
+        padding: 110px 0 55px;       /* ainda menos espaço na faixa */
     }
 
     .simbolo-tipo {
-        width: 210px;
+        width: 210px;                /* círculo menor */
         height: 210px;
     }
 
     .simbolo-tipo img {
-        width: 160px;
+        width: 160px;                /* símbolo menor dentro do círculo */
         height: 160px;
     }
 

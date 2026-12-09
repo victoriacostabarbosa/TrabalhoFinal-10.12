@@ -1,124 +1,149 @@
+
 :root {
-    --terra: #c9a477;
-    --terra-forte: #a8773f;
-    --terra-escuro: #513719;
-    --terra-claro: #f6eee3;
+    --terra: #c9a477;          /* cor principal (marrom claro) */
+    --terra-forte: #a8773f;    /* tom mais forte, usado em destaques e sombras */
+    --terra-escuro: #513719;   /* tom bem escuro, usado em textos e títulos */
+    --terra-claro: #f6eee3;    /* tom quase branco, usado em fundos suaves */
 }
+
 
 .destaque-terra {
-    padding: 150px 0 100px;
-    background:
-        radial-gradient(circle at 15% 20%, rgba(201, 164, 119, 0.40), transparent 40%),
-        radial-gradient(circle at 85% 80%, rgba(168, 119, 63, 0.20), transparent 45%),
-        linear-gradient(135deg, var(--terra-claro), var(--branco), #fff7dc);
+    padding: 150px 0 100px;    /* espaço interno: 150px em cima (para não ficar sob a barra fixa), 100px embaixo */
+    background:                /* fundo feito de 3 camadas sobrepostas: */
+        radial-gradient(circle at 15% 20%, rgba(201, 164, 119, 0.40), transparent 40%),  /* mancha marrom clara no canto superior esquerdo */
+        radial-gradient(circle at 85% 80%, rgba(168, 119, 63, 0.20), transparent 45%),   /* mancha marrom forte no canto inferior direito */
+        linear-gradient(135deg, var(--terra-claro), var(--branco), #fff7dc);             /* degradê diagonal de bege a branco a creme */
 }
 
+/* ===== CÍRCULO DO SÍMBOLO DO TIPO =====
+   O círculo marrom onde fica a imagem da montanha, à esquerda do título */
 .simbolo-tipo {
-    display: flex;
-    flex-shrink: 0;
-    align-items: center;
-    justify-content: center;
-    width: 280px;
-    height: 280px;
-    border: 6px solid var(--branco);
-    border-radius: 50%;
-    background: radial-gradient(circle, #ecdcc6 0%, var(--terra) 100%);
-    box-shadow: 0 12px 30px rgba(168, 119, 63, 0.3);
-    line-height: 1;
+    display: flex;              /* permite centralizar a imagem dentro */
+    flex-shrink: 0;             /* impede que o círculo seja espremido em telas estreitas */
+    align-items: center;        /* centraliza a imagem na vertical */
+    justify-content: center;    /* centraliza a imagem na horizontal */
+    width: 280px;               /* largura do círculo */
+    height: 280px;              /* altura do círculo (igual à largura) */
+    border: 6px solid var(--branco);   /* borda branca de 6px */
+    border-radius: 50%;         /* 50% transforma o quadrado em círculo */
+    background: radial-gradient(circle, #ecdcc6 0%, var(--terra) 100%);  /* degradê do centro (claro) para a borda (marrom) */
+    box-shadow: 0 12px 30px rgba(168, 119, 63, 0.3);   /* sombra suave embaixo do círculo */
+    line-height: 1;             /* altura de linha mínima, para não sobrar espaço ao redor de um emoji ou imagem */
 }
 
+/* A imagem (símbolo) dentro do círculo */
 .simbolo-tipo img {
     width: 240px;
     height: 240px;
-    object-fit: contain;
+    object-fit: contain;        /* mostra a imagem inteira, sem cortar nem distorcer */
 }
+
 
 .simbolo-alternativo {
     font-size: 130px;
 }
 
+
 .etiqueta-terra {
-    background: var(--terra-claro);
-    color: var(--terra-forte);
+    background: var(--terra-claro);   /* fundo bege claro */
+    color: var(--terra-forte);        /* texto marrom */
 }
+
 
 .destaque-terra h1 {
-    color: var(--terra-escuro);
+    color: var(--terra-escuro);       /* marrom escuro */
 }
 
+/* ===== BOTÃO "Conhecer o elemento" ===== */
 .botao-terra {
-    background: linear-gradient(135deg, var(--terra), var(--terra-forte));
-    box-shadow: 0 6px 16px rgba(168, 119, 63, 0.35);
+    background: linear-gradient(135deg, var(--terra), var(--terra-forte));   /* degradê diagonal marrom */
+    box-shadow: 0 6px 16px rgba(168, 119, 63, 0.35);                         /* sombra marrom */
 }
 
+/* Quando o mouse passa por cima: a sombra cresce */
 .botao-terra:hover {
     box-shadow: 0 10px 22px rgba(168, 119, 63, 0.45);
 }
 
+
 .imagem-terra {
-    background: radial-gradient(circle, var(--branco) 55%, var(--terra-claro));
+    background: radial-gradient(circle, var(--branco) 55%, var(--terra-claro));   /* branco no centro, bege na borda */
 }
 
+/* ===== TÍTULOS DAS 3 FAIXAS =====
+   O "#" seleciona pelo id. Pinta os títulos h2 de:
+   #sobre (Sobre o tipo), #relacoes (Vantagens e fraquezas) e #exemplos (Pokémon do tipo) */
 #sobre .texto-secao h2,
 #relacoes .titulo-secao h2,
 #exemplos .titulo-secao h2 {
-    color: var(--terra-escuro);
+    color: var(--terra-escuro);       /* marrom escuro */
 }
 
+/* O traço colorido que fica embaixo de cada um desses títulos */
 #sobre .texto-secao h2::after,
 #relacoes .titulo-secao h2::after,
 #exemplos .titulo-secao h2::after {
-    background: linear-gradient(90deg, var(--terra-escuro), var(--amarelo));
+    background: linear-gradient(90deg, var(--terra-escuro), var(--amarelo));   /* degradê da esquerda (marrom) para a direita (amarelo) */
 }
 
+
+/* Ao passar o mouse, a borda do cartão fica marrom */
 .cartao-terra:hover {
     border-color: var(--terra);
 }
 
+/* A etiqueta pequena do cartão ("Ataque", "Defesa") */
 .cartao-terra .etiqueta-info {
     background: var(--terra-claro);
     color: var(--terra-forte);
 }
 
+/* O título do cartão ("Forte contra", "Fraco contra", "Resiste a") */
 .cartao-terra h3 {
     color: var(--terra-escuro);
 }
 
+/* ===== LISTA DE TIPOS (Fogo, Elétrico, Veneno...) ===== */
 .lista-tipos {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
-    margin-top: 16px;
-    list-style: none;
+    display: flex;           /* coloca os itens lado a lado */
+    flex-wrap: wrap;         /* quando faltar espaço, o item vai para a linha de baixo */
+    gap: 8px;                /* espaço de 8px entre os itens */
+    margin-top: 16px;        /* espaço acima da lista */
+    list-style: none;        /* remove as bolinhas padrão da lista */
 }
 
+/* Cada item da lista vira uma "pílula" colorida */
 .lista-tipos li {
-    padding: 4px 14px;
-    border-radius: 20px;
-    background: var(--terra);
-    color: var(--terra-escuro);
+    padding: 4px 14px;               /* espaço interno: 4px em cima/embaixo, 14px nas laterais */
+    border-radius: 20px;             /* cantos bem arredondados */
+    background: var(--terra);        /* fundo marrom */
+    color: var(--terra-escuro);      /* texto marrom escuro */
     font-size: 14px;
-    font-weight: 600;
+    font-weight: 600;                /* semi-negrito */
 }
 
+
+
+/* Tablet (até 960px): menos espaço na faixa do topo */
 @media (max-width: 960px) {
     .destaque-terra {
         padding: 130px 0 70px;
     }
 }
 
+/* Celular (até 520px): reduz espaços e tamanhos */
 @media (max-width: 520px) {
     .destaque-terra {
-        padding: 110px 0 55px;
+        padding: 110px 0 55px;       /* ainda menos espaço na faixa */
     }
 
     .simbolo-tipo {
-        width: 210px;
+        width: 210px;                /* círculo menor */
         height: 210px;
     }
 
     .simbolo-tipo img {
-        width: 160px;
+        width: 160px;                /* símbolo menor dentro do círculo */
         height: 160px;
     }
 
