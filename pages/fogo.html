@@ -1,1 +1,233 @@
-// Cartas do elemento Fogo
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tipo Fogo | Poké Busca</title>
+    <meta name="description"
+        content="Conheça o tipo Fogo no universo Pokémon: símbolo, características, vantagens, fraquezas e exemplos.">
+    <link rel="stylesheet" href="../css/global.css">
+    <link rel="stylesheet" href="../css/fogo.css">
+    <link rel="stylesheet" href="../css/card.css">
+    <script src="../js/menu.js" defer></script>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="cabecalho">
+        <div class="conteudo-cabecalho conteiner">
+
+            <div class="conteiner-logotipo">
+                <a href="../index.html" class="logotipo" aria-label="Poké Busca - início">
+                    <span class="marca-logotipo">◉</span>
+                    <span class="texto-logotipo">POKE <strong>BUSCA</strong></span>
+                </a>
+            </div>
+
+            <button class="botao-menu" id="botaoMenu" type="button" aria-label="Abrir menu" aria-expanded="false"
+                aria-controls="menuNavegacao">☰</button>
+
+            <nav class="navegacao" id="menuNavegacao" aria-label="Navegação principal">
+                <a href="../index.html" data-tipo="inicio">Início</a>
+                <a href="fogo.html" data-tipo="fogo" aria-current="page">Fogo</a>
+                <a href="agua.html" data-tipo="agua">Água</a>
+                <a href="planta.html" data-tipo="planta">Planta</a>
+                <a href="terra.html" data-tipo="terra">Terra</a>
+                <a href="eletrico.html" data-tipo="eletrico">Elétrico</a>
+                <a href="psiquico.html" data-tipo="psiquico">Psíquico</a>
+                <a href="../equipe.html" data-tipo="inicio">Nossa Equipe</a>
+            </nav>
+
+        </div>
+    </header>
+
+    <main>
+
+        <section class="destaque destaque-fogo" id="inicio">
+            <div class="conteiner conteudo-destaque">
+
+                <div class="simbolo-tipo">
+                    <img src="../img/fogo.png"
+                        alt="Símbolo do tipo Fogo">
+                </div>
+
+                <div class="texto-destaque">
+                    <span class="subtitulo-destaque etiqueta-fogo">TIPO FOGO</span>
+
+                    <h1>Elemento Fogo</h1>
+                    <p>O tipo Fogo representa o calor, a energia e a força das chamas. Seu símbolo é uma chama,
+                        que traduz a intensidade e o poder ofensivo dos Pokémon desse elemento.</p>
+
+                    <a href="#sobre" class="botao-principal botao-fogo">Conhecer o elemento</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="secao-clara secao" id="sobre">
+            <div class="conteiner conteudo-secao">
+
+                <div class="imagem-destaque imagem-fogo">
+                    <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/4.png"
+                        alt="Charmander, representante do tipo Fogo">
+                </div>
+
+                <div class="texto-secao">
+                    <h2>Sobre o tipo Fogo</h2>
+                    <p>
+                        Os Pokémon do tipo Fogo costumam ser ágeis e agressivos, com golpes que queimam e causam
+                        muito dano. Eles aparecem na natureza em locais quentes, como vulcões e cavernas, e muitos
+                        possuem uma chama que acompanha o seu estado de ânimo e a sua saúde.
+                    </p>
+                    <p>
+                        Além do símbolo da chama, o elemento é associado às cores vermelha e laranja, que remetem
+                        ao calor e à energia do fogo.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="secao-branca secao" id="relacoes">
+            <div class="conteiner">
+
+                <div class="titulo-secao">
+                    <h2>Vantagens e fraquezas</h2>
+                    <p>
+                        Cada tipo tem pontos fortes e fracos em batalha. Veja como o Fogo se comporta
+                        diante dos outros elementos.
+                    </p>
+                </div>
+
+                <div class="grade-info">
+
+                    <article class="cartao-info cartao-fogo">
+                        <span class="etiqueta-info">Ataque</span>
+                        <h3>Forte contra</h3>
+                        <ul class="lista-tipos">
+                            <li>Planta</li>
+                            <li>Gelo</li>
+                            <li>Inseto</li>
+                            <li>Aço</li>
+                        </ul>
+                    </article>
+
+                    <article class="cartao-info cartao-fogo">
+                        <span class="etiqueta-info">Ataque</span>
+                        <h3>Fraco contra</h3>
+                        <ul class="lista-tipos">
+                            <li>Água</li>
+                            <li>Terra</li>
+                            <li>Pedra</li>
+                        </ul>
+                    </article>
+
+                    <article class="cartao-info cartao-fogo">
+                        <span class="etiqueta-info">Defesa</span>
+                        <h3>Resiste a</h3>
+                        <ul class="lista-tipos">
+                            <li>Fogo</li>
+                            <li>Planta</li>
+                            <li>Gelo</li>
+                            <li>Inseto</li>
+                            <li>Aço</li>
+                            <li>Fada</li>
+                        </ul>
+                    </article>
+
+                </div>
+
+            </div>
+        </section>
+
+        <section class="secao-suave secao" id="exemplos">
+            <div class="conteiner">
+
+                <div class="titulo-secao">
+                    <h2>Pokémon do tipo Fogo</h2>
+                    <p>Alguns dos representantes mais conhecidos do elemento.</p>
+                </div>
+
+                <div class="grade-exemplos">
+
+                    <article class="cartao-pokemon">
+                        <div id="id" class="numero-id" data-numero="6"></div>
+                        <div id="nome" class="pokemon-nome"></div>
+                        <img id="imagem" class="imagem-pokemon" alt="Imagem do Pokémon">
+                        <div id="tipo" class="tipo-pokemon"></div>
+                        <div id="altura" class="altura-pokemon"></div>
+                        <div id="peso" class="peso-pokemon"></div>
+                    </article>
+
+                    <article class="cartao-pokemon">
+                        <div id="id" class="numero-id" data-numero="59"></div>
+                        <div id="nome" class="pokemon-nome"></div>
+                        <img id="imagem" class="imagem-pokemon" alt="Imagem do Pokémon">
+                        <div id="tipo" class="tipo-pokemon"></div>
+                        <div id="altura" class="altura-pokemon"></div>
+                        <div id="peso" class="peso-pokemon"></div>
+                    </article>
+
+                    <article class="cartao-pokemon">
+                        <div id="id" class="numero-id" data-numero="146"></div>
+                        <div id="nome" class="pokemon-nome"></div>
+                        <img id="imagem" class="imagem-pokemon" alt="Imagem do Pokémon">
+                        <div id="tipo" class="tipo-pokemon"></div>
+                        <div id="altura" class="altura-pokemon"></div>
+                        <div id="peso" class="peso-pokemon"></div>
+                    </article>
+
+                    <article class="cartao-pokemon">
+                        <div id="id" class="numero-id" data-numero="244"></div>
+                        <div id="nome" class="pokemon-nome"></div>
+                        <img id="imagem" class="imagem-pokemon" alt="Imagem do Pokémon">
+                        <div id="tipo" class="tipo-pokemon"></div>
+                        <div id="altura" class="altura-pokemon"></div>
+                        <div id="peso" class="peso-pokemon"></div>
+                    </article>
+
+                    <article class="cartao-pokemon">
+                        <div id="id" class="numero-id" data-numero="250"></div>
+                        <div id="nome" class="pokemon-nome"></div>
+                        <img id="imagem" class="imagem-pokemon" alt="Imagem do Pokémon">
+                        <div id="tipo" class="tipo-pokemon"></div>
+                        <div id="altura" class="altura-pokemon"></div>
+                        <div id="peso" class="peso-pokemon"></div>
+                    </article>
+
+                    <article class="cartao-pokemon">
+                        <div id="id" class="numero-id" data-numero="655"></div>
+                        <div id="nome" class="pokemon-nome"></div>
+                        <img id="imagem" class="imagem-pokemon" alt="Imagem do Pokémon">
+                        <div id="tipo" class="tipo-pokemon"></div>
+                        <div id="altura" class="altura-pokemon"></div>
+                        <div id="peso" class="peso-pokemon"></div>
+                    </article>
+
+
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="rodape">
+        <div class="conteiner">
+            <p>2026 Poké Busca · Projeto desenvolvido para fins educacionais · Projeto Integrador</p>
+            <p>
+                Dados fornecidos pela <a href="https://pokeapi.co" target="_blank"
+                    rel="noopener noreferrer">PokéAPI</a>. Pokémon e seus personagens são marcas de seus
+                respectivos proprietários.
+            </p>
+        </div>
+    </footer>
+
+    <script src="../js/api.js"></script>
+
+</body>
+
+</html>
