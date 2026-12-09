@@ -50,25 +50,25 @@ code { /*Trechos de código*/
     border-radius: 6px; /*Arredondamento dos cantos*/
     background: var(--azul-claro);
     color: var(--azul-escuro);
-    font-size: 0.9em;
+    font-size: 0.9em; /*Tamanho da fonte em relação ao elemento pai*/
 }
 
-.conteiner {
-    width: 90%;
-    max-width: 1160px;
-    margin: 0 auto;
+.conteiner { /*Organiza o conteúdo dentro de uma caixa centralizada*/
+    width: 90%; /*Largura*/
+    max-width: 1160px; /*Largura máxima*/
+    margin: 0 auto; /*Centraliza o elemento*/
 }
 
-.secao {
+.secao { /*Define o espaçamento das seções*/
     padding: 90px 0;
 }
 
 /* Cabeçalho */
 
 .cabecalho {
-    position: sticky;
+    position: sticky; /*Mantém o cabeçalho no topo durante a rolagem do site*/
     top: 0;
-    z-index: 10;
+    z-index: 10; /*Define a ordem dos elementos, colocando um na frente do outro*/
     background: rgba(255, 255, 255, 0.95);
     border-bottom: 1px solid var(--borda);
     box-shadow: 0 2px 12px rgba(33, 59, 89, 0.05);
