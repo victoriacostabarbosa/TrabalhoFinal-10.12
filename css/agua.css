@@ -1,0 +1,105 @@
+:root {
+    --agua: #74b9f0;
+    --agua-forte: #3b8fd6;
+    --agua-escuro: #173b5c;
+    --agua-claro: #eaf4fd;
+}
+
+.destaque {
+    padding: 150px 0 100px;
+    background:
+        radial-gradient(circle at 15% 20%, rgba(116, 185, 240, 0.4), transparent 40%),
+        radial-gradient(circle at 85% 80%, rgba(59, 143, 214, 0.2), transparent 45%),
+        linear-gradient(135deg, var(--agua-claro), var(--branco), #effaff);
+}
+
+.simbolo-tipo {
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    width: 280px;
+    height: 280px;
+    border: 6px solid var(--branco);
+    border-radius: 50%;
+    background: radial-gradient(circle, #cfe6fa, var(--agua));
+    box-shadow: 0 12px 30px rgba(59, 143, 214, 0.3);
+}
+
+.simbolo-tipo img {
+    width: 240px;
+    height: 240px;
+    object-fit: contain;
+}
+
+.subtitulo-destaque,
+.etiqueta-info {
+    background: var(--agua-claro);
+    color: var(--agua-forte);
+}
+
+.botao-principal {
+    background: linear-gradient(135deg, var(--agua), var(--agua-forte));
+    box-shadow: 0 6px 16px rgba(59, 143, 214, 0.35);
+}
+
+.botao-principal:hover {
+    box-shadow: 0 10px 22px rgba(59, 143, 214, 0.45);
+}
+
+.imagem-destaque {
+    background: radial-gradient(circle, var(--branco) 55%, var(--agua-claro));
+}
+
+
+.texto-destaque h1,
+.titulo-secao h2,
+.texto-secao h2,
+.cartao-info h3,
+.cartao-exemplo h3 {
+    color: var(--agua-escuro);
+}
+
+.cartao-info:hover,
+.cartao-exemplo:hover {
+    border-color: var(--agua);
+}
+
+.lista-tipos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 16px;
+    list-style: none;
+}
+
+.lista-tipos li {
+    padding: 4px 14px;
+    border-radius: 20px;
+    background: var(--agua);
+    color: var(--agua-escuro);
+    font-size: 14px;
+    font-weight: 600;
+}
+
+@media (max-width: 960px) {
+    .destaque {
+        padding: 130px 0 70px;
+    }
+}
+
+@media (max-width: 520px) {
+    .destaque {
+        padding: 110px 0 55px;
+    }
+
+    .simbolo-tipo {
+        width: 210px;
+        height: 210px;
+    }
+
+    .simbolo-tipo img {
+        width: 160px;
+        height: 160px;
+    }
+}
