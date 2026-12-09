@@ -1,147 +1,124 @@
-
 :root {
-    --planta: #81c995;          /* cor principal (verde claro) */
-    --planta-forte: #3f9b5c;    /* tom mais forte, usado em destaques e sombras */
-    --planta-escuro: #194d2b;   /* tom bem escuro, usado em textos e títulos */
-    --planta-claro: #eaf6ee;    /* tom quase branco, usado em fundos suaves */
+    --planta: #81c995;
+    --planta-forte: #3f9b5c;
+    --planta-escuro: #194d2b;
+    --planta-claro: #eaf6ee;
 }
 
-/* ===== FAIXA DO TOPO (primeira faixa da página) =====
-   Usada junto com a classe "destaque" do global.css */
 .destaque-planta {
-    padding: 150px 0 100px;    /* espaço interno: 150px em cima (para não ficar sob a barra fixa), 100px embaixo */
-    background:                /* fundo feito de 3 camadas sobrepostas: */
-        radial-gradient(circle at 15% 20%, rgba(129, 201, 149, 0.40), transparent 40%),  /* mancha verde clara no canto superior esquerdo */
-        radial-gradient(circle at 85% 80%, rgba(63, 155, 92, 0.20), transparent 45%),    /* mancha verde forte no canto inferior direito */
-        linear-gradient(135deg, var(--planta-claro), var(--branco), #f6fbd9);            /* degradê diagonal de verde claro a branco a amarelo-esverdeado */
+    padding: 150px 0 100px;
+    background:
+        radial-gradient(circle at 15% 20%, rgba(129, 201, 149, 0.40), transparent 40%),
+        radial-gradient(circle at 85% 80%, rgba(63, 155, 92, 0.20), transparent 45%),
+        linear-gradient(135deg, var(--planta-claro), var(--branco), #f6fbd9);
 }
 
-/* ===== CÍRCULO DO SÍMBOLO DO TIPO =====
-   O círculo verde onde fica a imagem da folha, à esquerda do título */
 .simbolo-tipo {
-    display: flex;              /* permite centralizar a imagem dentro */
-    flex-shrink: 0;             /* impede que o círculo seja espremido em telas estreitas */
-    align-items: center;        /* centraliza a imagem na vertical */
-    justify-content: center;    /* centraliza a imagem na horizontal */
-    width: 280px;               /* largura do círculo */
-    height: 280px;              /* altura do círculo (igual à largura) */
-    border: 6px solid var(--branco);   /* borda branca de 6px */
-    border-radius: 50%;         /* 50% transforma o quadrado em círculo */
-    background: radial-gradient(circle, #d3eedb 0%, var(--planta) 100%);  /* degradê do centro (verde bem claro) para a borda (verde) */
-    box-shadow: 0 12px 30px rgba(63, 155, 92, 0.3);   /* sombra suave embaixo do círculo */
-
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    width: 280px;
+    height: 280px;
+    border: 6px solid var(--branco);
+    border-radius: 50%;
+    background: radial-gradient(circle, #d3eedb 0%, var(--planta) 100%);
+    box-shadow: 0 12px 30px rgba(63, 155, 92, 0.3);
+    line-height: 1;
 }
 
-/* A imagem (símbolo) dentro do círculo */
 .simbolo-tipo img {
     width: 240px;
     height: 240px;
-    object-fit: contain;        /* mostra a imagem inteira, sem cortar nem distorcer */
+    object-fit: contain;
 }
 
-/* Tamanho de um emoji usado no lugar da imagem.
-   (Não é usado no HTML atual.) */
 .simbolo-alternativo {
     font-size: 130px;
 }
 
-/* ===== ETIQUETA "TIPO PLANTA" ===== */
 .etiqueta-planta {
-    background: var(--planta-claro);   /* fundo verde bem claro */
-    color: var(--planta-forte);        /* texto verde */
+    background: var(--planta-claro);
+    color: var(--planta-forte);
 }
 
-/* ===== TÍTULO PRINCIPAL (h1) da faixa do topo ===== */
 .destaque-planta h1 {
-    color: var(--planta-escuro);       /* verde escuro */
+    color: var(--planta-escuro);
 }
 
-/* ===== BOTÃO "Conhecer o elemento" ===== */
 .botao-planta {
-    background: linear-gradient(135deg, var(--planta), var(--planta-forte));   /* degradê diagonal de verde claro a verde forte */
-    box-shadow: 0 6px 16px rgba(63, 155, 92, 0.35);                            /* sombra verde */
+    background: linear-gradient(135deg, var(--planta), var(--planta-forte));
+    box-shadow: 0 6px 16px rgba(63, 155, 92, 0.35);
 }
 
-/* Quando o mouse passa por cima: a sombra cresce */
 .botao-planta:hover {
     box-shadow: 0 10px 22px rgba(63, 155, 92, 0.45);
 }
 
-/* ===== CÍRCULO ATRÁS DA IMAGEM DO POKÉMON (faixa "Sobre o tipo") ===== */
 .imagem-planta {
-    background: radial-gradient(circle, var(--branco) 55%, var(--planta-claro));   /* branco no centro, verde claro na borda */
+    background: radial-gradient(circle, var(--branco) 55%, var(--planta-claro));
 }
 
-/* ===== TÍTULOS DAS 3 FAIXAS =====
-   O "#" seleciona pelo id. Pinta os títulos h2 de:
-   #sobre (Sobre o tipo), #relacoes (Vantagens e fraquezas) e #exemplos (Pokémon do tipo) */
 #sobre .texto-secao h2,
 #relacoes .titulo-secao h2,
 #exemplos .titulo-secao h2 {
-    color: var(--planta-escuro);       /* verde escuro */
+    color: var(--planta-escuro);
 }
 
+#sobre .texto-secao h2::after,
+#relacoes .titulo-secao h2::after,
+#exemplos .titulo-secao h2::after {
+    background: linear-gradient(90deg, var(--planta-forte), var(--amarelo));
+}
 
-
-/* ===== CARTÕES DE VANTAGENS E FRAQUEZAS ===== */
-
-/* Ao passar o mouse, a borda do cartão fica verde */
 .cartao-planta:hover {
     border-color: var(--planta);
 }
 
-/* A etiqueta pequena do cartão ("Ataque", "Defesa") */
 .cartao-planta .etiqueta-info {
     background: var(--planta-claro);
     color: var(--planta-forte);
 }
 
-/* O título do cartão ("Forte contra", "Fraco contra", "Resiste a") */
 .cartao-planta h3 {
     color: var(--planta-escuro);
 }
 
-/* ===== LISTA DE TIPOS (Água, Terra, Pedra...) ===== */
 .lista-tipos {
-    display: flex;           /* coloca os itens lado a lado */
-    flex-wrap: wrap;         /* quando faltar espaço, o item vai para a linha de baixo */
-    gap: 8px;                /* espaço de 8px entre os itens */
-    margin-top: 16px;        /* espaço acima da lista */
-    list-style: none;        /* remove as bolinhas padrão da lista */
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 16px;
+    list-style: none;
 }
 
-/* Cada item da lista vira uma "pílula" colorida */
 .lista-tipos li {
-    padding: 4px 14px;               /* espaço interno: 4px em cima/embaixo, 14px nas laterais */
-    border-radius: 20px;             /* cantos bem arredondados */
-    background: var(--planta);       /* fundo verde */
-    color: var(--planta-escuro);     /* texto verde escuro */
+    padding: 4px 14px;
+    border-radius: 20px;
+    background: var(--planta);
+    color: var(--planta-escuro);
     font-size: 14px;
-    font-weight: 600;                /* semi-negrito */
+    font-weight: 600;
 }
 
-
-
-/* Tablet (até 960px): menos espaço na faixa do topo */
 @media (max-width: 960px) {
     .destaque-planta {
         padding: 130px 0 70px;
     }
 }
 
-/* Celular (até 520px): reduz espaços e tamanhos */
 @media (max-width: 520px) {
     .destaque-planta {
-        padding: 110px 0 55px;       /* ainda menos espaço na faixa */
+        padding: 150px 0 55px;
     }
 
     .simbolo-tipo {
-        width: 210px;                /* círculo menor */
+        width: 210px;
         height: 210px;
     }
 
     .simbolo-tipo img {
-        width: 160px;                /* símbolo menor dentro do círculo */
+        width: 160px;
         height: 160px;
     }
 

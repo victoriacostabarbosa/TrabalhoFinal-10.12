@@ -1,75 +1,57 @@
-
 :root {
-    --agua: #74b9f0;          /* cor principal (azul claro) */
-    --agua-forte: #3b8fd6;    /* tom mais forte, usado em destaques e sombras */
-    --agua-escuro: #173b5c;   /* tom bem escuro (azul-marinho), usado em textos e títulos */
-    --agua-claro: #eaf4fd;    /* tom quase branco, usado em fundos suaves */
+    --agua: #74b9f0;
+    --agua-forte: #3b8fd6;
+    --agua-escuro: #173b5c;
+    --agua-claro: #eaf4fd;
 }
 
-/* ===== FAIXA DO TOPO (primeira faixa da página) =====
-   ATENÇÃO: aqui o seletor é ".destaque" (genérico), e não ".destaque-agua".
-   Isso redefine o ".destaque" do global.css, mas só nesta página, porque só ela carrega este arquivo. */
 .destaque {
-    padding: 150px 0 100px;    /* espaço interno: 150px em cima (para não ficar sob a barra fixa), 100px embaixo */
-    background:                /* fundo feito de 3 camadas sobrepostas: */
-        radial-gradient(circle at 15% 20%, rgba(116, 185, 240, 0.4), transparent 40%),  /* mancha azul clara no canto superior esquerdo */
-        radial-gradient(circle at 85% 80%, rgba(59, 143, 214, 0.2), transparent 45%),   /* mancha azul forte no canto inferior direito */
-        linear-gradient(135deg, var(--agua-claro), var(--branco), #effaff);             /* degradê diagonal de azul claro a branco a azul gelo */
+    padding: 150px 0 100px;
+    background:
+        radial-gradient(circle at 15% 20%, rgba(116, 185, 240, 0.4), transparent 40%),
+        radial-gradient(circle at 85% 80%, rgba(59, 143, 214, 0.2), transparent 45%),
+        linear-gradient(135deg, var(--agua-claro), var(--branco), #effaff);
 }
 
-/* ===== CÍRCULO DO SÍMBOLO DO TIPO =====
-   O círculo azul onde fica a imagem da gota, à esquerda do título */
 .simbolo-tipo {
-    display: flex;              /* permite centralizar a imagem dentro */
-    flex-shrink: 0;             /* impede que o círculo seja espremido em telas estreitas */
-    align-items: center;        /* centraliza a imagem na vertical */
-    justify-content: center;    /* centraliza a imagem na horizontal */
-    width: 280px;               /* largura do círculo */
-    height: 280px;              /* altura do círculo (igual à largura) */
-    border: 6px solid var(--branco);   /* borda branca de 6px */
-    border-radius: 50%;         /* 50% transforma o quadrado em círculo */
-    background: radial-gradient(circle, #cfe6fa, var(--agua));   /* degradê do centro (azul bem claro) para a borda (azul) */
-    box-shadow: 0 12px 30px rgba(59, 143, 214, 0.3);             /* sombra suave embaixo do círculo */
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    width: 280px;
+    height: 280px;
+    border: 6px solid var(--branco);
+    border-radius: 50%;
+    background: radial-gradient(circle, #cfe6fa, var(--agua));
+    box-shadow: 0 12px 30px rgba(59, 143, 214, 0.3);
 }
 
-/* A imagem (símbolo) dentro do círculo */
 .simbolo-tipo img {
     width: 240px;
     height: 240px;
-    object-fit: contain;        /* mostra a imagem inteira, sem cortar nem distorcer */
+    object-fit: contain;
 }
 
-/* ===== ETIQUETAS =====
-   Vale para a etiqueta "TIPO ÁGUA" (.subtitulo-destaque)
-   e para as etiquetas pequenas dos cartões, como "Ataque" e "Defesa" (.etiqueta-info) */
 .subtitulo-destaque,
 .etiqueta-info {
-    background: var(--agua-claro);   /* fundo azul bem claro */
-    color: var(--agua-forte);        /* texto azul */
+    background: var(--agua-claro);
+    color: var(--agua-forte);
 }
 
-/* ===== BOTÃO "Conhecer o elemento" =====
-   Seletor genérico: vale para todo .botao-principal desta página */
 .botao-principal {
-    background: linear-gradient(135deg, var(--agua), var(--agua-forte));   /* degradê diagonal de azul claro a azul forte */
-    box-shadow: 0 6px 16px rgba(59, 143, 214, 0.35);                       /* sombra azul */
+    background: linear-gradient(135deg, var(--agua), var(--agua-forte));
+    box-shadow: 0 6px 16px rgba(59, 143, 214, 0.35);
 }
 
-/* Quando o mouse passa por cima: a sombra cresce */
 .botao-principal:hover {
     box-shadow: 0 10px 22px rgba(59, 143, 214, 0.45);
 }
 
-/* ===== CÍRCULO ATRÁS DA IMAGEM DO POKÉMON (faixa "Sobre o tipo") ===== */
 .imagem-destaque {
-    background: radial-gradient(circle, var(--branco) 55%, var(--agua-claro));   /* branco no centro, azul claro na borda */
+    background: radial-gradient(circle, var(--branco) 55%, var(--agua-claro));
 }
 
 
-/* ===== TÍTULOS =====
-   Pinta de azul-marinho todos estes títulos:
-   h1 da faixa do topo, h2 de cada faixa e h3 dos cartões.
-   (.cartao-exemplo não existe no HTML; esse seletor não tem efeito.) */
 .texto-destaque h1,
 .titulo-secao h2,
 .texto-secao h2,
@@ -78,54 +60,46 @@
     color: var(--agua-escuro);
 }
 
-/* ===== CARTÕES: BORDA AO PASSAR O MOUSE =====
-   (.cartao-exemplo não existe no HTML; esse seletor não tem efeito.) */
 .cartao-info:hover,
 .cartao-exemplo:hover {
-    border-color: var(--agua);    /* a borda do cartão fica azul */
+    border-color: var(--agua);
 }
 
-/* ===== LISTA DE TIPOS ===== */
 .lista-tipos {
-    display: flex;           /* coloca os itens lado a lado */
-    flex-wrap: wrap;         /* quando faltar espaço, o item vai para a linha de baixo */
-    gap: 8px;                /* espaço de 8px entre os itens */
-    margin-top: 16px;        /* espaço acima da lista */
-    list-style: none;        /* remove as bolinhas padrão da lista */
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 16px;
+    list-style: none;
 }
 
-/* Cada item da lista vira uma "pílula" colorida */
 .lista-tipos li {
-    padding: 4px 14px;               /* espaço interno: 4px em cima/embaixo, 14px nas laterais */
-    border-radius: 20px;             /* cantos bem arredondados */
-    background: var(--agua);         /* fundo azul */
-    color: var(--agua-escuro);       /* texto azul-marinho */
+    padding: 4px 14px;
+    border-radius: 20px;
+    background: var(--agua);
+    color: var(--agua-escuro);
     font-size: 14px;
-    font-weight: 600;                /* semi-negrito */
+    font-weight: 600;
 }
 
-
-
-/* Tablet (até 960px): menos espaço na faixa do topo */
 @media (max-width: 960px) {
     .destaque {
         padding: 130px 0 70px;
     }
 }
 
-/* Celular (até 520px): reduz espaços e tamanhos */
 @media (max-width: 520px) {
     .destaque {
-        padding: 110px 0 55px;       /* ainda menos espaço na faixa */
+        padding: 150px 0 55px;
     }
 
     .simbolo-tipo {
-        width: 210px;                /* círculo menor */
+        width: 210px;
         height: 210px;
     }
 
     .simbolo-tipo img {
-        width: 160px;                /* símbolo menor dentro do círculo */
+        width: 160px;
         height: 160px;
     }
 }
