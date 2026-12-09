@@ -21,11 +21,6 @@
     padding: 0;
 }
 
-html {
-    scroll-behavior: smooth;
-    scroll-padding-top: 80px;
-}
-
 body {
     background: var(--fundo);
     color: var(--texto);
@@ -35,7 +30,7 @@ body {
 }
 
 a {
-    color: inherit;
+    color: var(--azul-escuro);
     text-decoration: none;
 }
 
@@ -151,14 +146,6 @@ code {
 
 .botao-menu:hover {
     background: var(--azul-claro);
-}
-
-.botao-menu:focus-visible,
-.navegacao a:focus-visible,
-.botao-principal:focus-visible,
-.botao-secundario:focus-visible {
-    outline: 3px solid var(--amarelo);
-    outline-offset: 2px;
 }
 
 .destaque {
@@ -501,7 +488,6 @@ code {
     height: 190px;
     margin: 0 auto 24px;
     border-radius: 50%;
-    object-fit: contain;
     box-shadow: var(--sombra-media);
 }
 
@@ -525,7 +511,6 @@ code {
     width: 210px;
     height: 210px;
     padding: 16px;
-    overflow: hidden;
     border: 1px solid var(--borda);
     border-radius: var(--raio);
     background: var(--branco);
