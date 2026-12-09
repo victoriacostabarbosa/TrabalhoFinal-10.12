@@ -1,4 +1,4 @@
-:root {
+:root {  /* Cria variáveis que podem ser usadas em todo o CSS */
     --azul: #396f9f;
     --azul-escuro: #213b59;
     --azul-claro: #eaf4fb;
@@ -11,7 +11,7 @@
     --cinza: #6e676f;
     --borda: #e5dddd;
 
-    --sombra-suave: 0 4px 14px rgba(33, 59, 89, 0.08);
+    --sombra-suave: 0 4px 14px rgba(33, 59, 89, 0.08); /*Define uma cor com transparência*/
     --sombra-media: 0 12px 30px rgba(33, 59, 89, 0.14);
     --raio: 20px;
 }
