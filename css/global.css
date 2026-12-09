@@ -13,41 +13,41 @@
 
     --sombra-suave: 0 4px 14px rgba(33, 59, 89, 0.08); /*Define uma cor com transparência*/
     --sombra-media: 0 12px 30px rgba(33, 59, 89, 0.14);
-    --raio: 20px;
+    --raio: 20px; /*Define o arredondamento dos cantos.*/
 }
 
-* {
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0;
+* { /*Seleciona todos os elementos.*/
+    box-sizing: border-box; /*Define como o tamanho dos elementos é calculado.*/
+    margin: 0; /*Espaçamento externo*/
+    padding: 0; /*Espaçamento interno*/
 }
 
 html {
-    scroll-behavior: smooth;
-    scroll-padding-top: 80px;
+    scroll-behavior: smooth; /*Define o comportamento da rolagem*/
+    scroll-padding-top: 80px; /*Define um espaço no topo durante a rolagem*/
 }
 
 body {
-    background: var(--fundo);
-    color: var(--texto);
-    font-family: "DM Sans", Arial, sans-serif;
-    font-size: 16px;
-    line-height: 1.7;
+    background: var(--fundo); /*Cor do fundo*/
+    color: var(--texto); /*Cor do texto*/
+    font-family: "DM Sans", Arial, sans-serif; /*Tipo de fonte*/
+    font-size: 16px; /*Tamanho da fonte*/
+    line-height: 1.7; /*Espaçamento entre as linhas*/
 }
 
-a {
+a { /*Links*/
     color: inherit;
     text-decoration: none;
 }
 
 img {
-    display: block;
-    max-width: 100%;
+    display: block; /*Faz o elemento ocupar uma linha*/
+    max-width: 100%; /*Define a largura máxima*/
 }
 
-code {
-    padding: 2px 7px;
-    border-radius: 6px;
+code { /*Trechos de código*/
+    padding: 2px 7px; /*Espaçamento interno*/
+    border-radius: 6px; /*Arredondamento dos cantos*/
     background: var(--azul-claro);
     color: var(--azul-escuro);
     font-size: 0.9em;
