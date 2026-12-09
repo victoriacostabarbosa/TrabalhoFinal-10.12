@@ -1,0 +1,111 @@
+:root {
+    --eletrico: #ffe082;
+    --eletrico-forte: #b8860b;
+    --eletrico-escuro: #5c4810;
+    --eletrico-claro: #fff8e1;
+}
+
+.destaque {
+    padding: 150px 0 100px;
+    background:
+        radial-gradient(circle at 15% 20%, rgba(255, 224, 130, 0.4), transparent 40%),
+        radial-gradient(circle at 85% 80%, rgba(184, 134, 11, 0.2), transparent 45%),
+        linear-gradient(135deg, var(--eletrico-claro), var(--branco), #fffbea);
+}
+
+.simbolo-tipo {
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    width: 280px;
+    height: 280px;
+    border: 6px solid var(--branco);
+    border-radius: 50%;
+    background: radial-gradient(circle, #fff0b3, var(--eletrico));
+    box-shadow: 0 12px 30px rgba(184, 134, 11, 0.3);
+}
+
+.simbolo-tipo img {
+    width: 240px;
+    height: 240px;
+    object-fit: contain;
+}
+
+.subtitulo-destaque,
+.etiqueta-info {
+    background: var(--eletrico-claro);
+    color: var(--eletrico-forte);
+}
+
+.botao-principal {
+    color: var(--eletrico-escuro);
+    background: linear-gradient(135deg, var(--eletrico), var(--eletrico-forte));
+    box-shadow: 0 6px 16px rgba(184, 134, 11, 0.35);
+}
+
+.botao-principal:hover {
+    box-shadow: 0 10px 22px rgba(184, 134, 11, 0.45);
+}
+
+.imagem-destaque {
+    background: radial-gradient(circle, var(--branco) 55%, var(--eletrico-claro));
+}
+
+.texto-destaque h1,
+.titulo-secao h2,
+.texto-secao h2,
+.cartao-info h3,
+.cartao-exemplo h3 {
+    color: var(--eletrico-escuro);
+}
+
+#sobre .texto-secao h2::after,
+#relacoes .titulo-secao h2::after,
+#exemplos .titulo-secao h2::after {
+    background: linear-gradient(90deg, var(--eletrico-forte), var(--amarelo));
+}
+
+.cartao-info:hover,
+.cartao-exemplo:hover {
+    border-color: var(--eletrico);
+}
+
+.lista-tipos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 16px;
+    list-style: none;
+}
+
+.lista-tipos li {
+    padding: 4px 14px;
+    border-radius: 20px;
+    background: var(--eletrico);
+    color: var(--eletrico-escuro);
+    font-size: 14px;
+    font-weight: 600;
+}
+
+@media (max-width: 960px) {
+    .destaque {
+        padding: 130px 0 70px;
+    }
+}
+
+@media (max-width: 520px) {
+    .destaque {
+        padding: 110px 0 55px;
+    }
+
+    .simbolo-tipo {
+        width: 210px;
+        height: 210px;
+    }
+
+    .simbolo-tipo img {
+        width: 160px;
+        height: 160px;
+    }
+}
