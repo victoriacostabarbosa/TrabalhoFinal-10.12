@@ -35,3 +35,47 @@ O objetivo principal do Poke Busca será unir informações sobre cada Pokémon 
 - Evoluções
 - Altura 
 - Peso
+
+
+# Estrutura de Páginas
+
+TrabalhoFinal-10.12/
+├── .vscode/
+│  └── settings.json
+├── css/
+│ ├── agua.css
+│ ├── card.css
+│ ├── eletrico.css
+│ ├── fogo.css
+│ ├── global.css
+│ ├── planta.css
+│ ├── psiquico.css
+│ └── terra.css
+├── img/
+│ ├── agua.png
+│ ├── eletrico.png
+│ ├── fogo.png
+│ ├── gabrielle.png
+│ ├── galico.png
+│ ├── jose.png
+│ ├── larissa.png
+│ ├── logo-codeforge.png
+│ ├── planta.png
+│ ├── psiquico.png
+│ ├── terra.png
+│ └── vic.png
+├── js/
+│ ├── api.js
+│ └── menu.js
+├── pages/
+│ ├── agua.html
+│ ├── eletrico.html
+│ ├── fogo.html
+│ ├── planta.html
+│ ├── psiquico.html
+│ └── terra.html
+├── equipe.html
+├── index.html
+├── pokemon.txt
+└── readme.md
+
