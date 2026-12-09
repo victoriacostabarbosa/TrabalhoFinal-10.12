@@ -1,0 +1,125 @@
+:root {
+    --psiquico: #c4a1e8;
+    --psiquico-forte: #8a5cc0;
+    --psiquico-escuro: #42245f;
+    --psiquico-claro: #f4ecfb;
+}
+
+.destaque-psiquico {
+    padding: 150px 0 100px;
+    background:
+        radial-gradient(circle at 15% 20%, rgba(196, 161, 232, 0.40), transparent 40%),
+        radial-gradient(circle at 85% 80%, rgba(138, 92, 192, 0.20), transparent 45%),
+        linear-gradient(135deg, var(--psiquico-claro), var(--branco), #fdf3fb);
+}
+
+.simbolo-tipo {
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    width: 280px;
+    height: 280px;
+    border: 6px solid var(--branco);
+    border-radius: 50%;
+    background: radial-gradient(circle, #e6d6f6 0%, var(--psiquico) 100%);
+    box-shadow: 0 12px 30px rgba(138, 92, 192, 0.3);
+    line-height: 1;
+}
+
+.simbolo-tipo img {
+    width: 240px;
+    height: 240px;
+    object-fit: contain;
+}
+
+.simbolo-alternativo {
+    font-size: 130px;
+}
+
+.etiqueta-psiquico {
+    background: var(--psiquico-claro);
+    color: var(--psiquico-forte);
+}
+
+.destaque-psiquico h1 {
+    color: var(--psiquico-escuro);
+}
+
+.botao-psiquico {
+    background: linear-gradient(135deg, var(--psiquico), var(--psiquico-forte));
+    box-shadow: 0 6px 16px rgba(138, 92, 192, 0.35);
+}
+
+.botao-psiquico:hover {
+    box-shadow: 0 10px 22px rgba(138, 92, 192, 0.45);
+}
+
+.imagem-psiquico {
+    background: radial-gradient(circle, var(--branco) 55%, var(--psiquico-claro));
+}
+
+#sobre .texto-secao h2,
+#relacoes .titulo-secao h2,
+#exemplos .titulo-secao h2 {
+    color: var(--psiquico-escuro);
+}
+
+#sobre .texto-secao h2::after,
+#relacoes .titulo-secao h2::after,
+#exemplos .titulo-secao h2::after {
+    background: linear-gradient(90deg, var(--psiquico-forte), var(--amarelo));
+}
+
+.cartao-psiquico:hover {
+    border-color: var(--psiquico);
+}
+
+.cartao-psiquico .etiqueta-info {
+    background: var(--psiquico-claro);
+    color: var(--psiquico-forte);
+}
+
+.cartao-psiquico h3 {
+    color: var(--psiquico-escuro);
+}
+
+.lista-tipos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 16px;
+    list-style: none;
+}
+
+.lista-tipos li {
+    padding: 4px 14px;
+    border-radius: 20px;
+    background: var(--psiquico);
+    color: var(--psiquico-escuro);
+    font-size: 14px;
+    font-weight: 600;
+}
+
+@media (max-width: 960px) {
+    .destaque-psiquico {
+        padding: 130px 0 70px;
+    }
+}
+
+@media (max-width: 520px) {
+    .destaque-psiquico {
+        padding: 110px 0 55px;
+    }
+
+    .simbolo-tipo {
+        width: 210px;
+        height: 210px;
+    }
+
+    .simbolo-tipo img {
+        width: 160px;
+        height: 160px;
+    }
+
+}
