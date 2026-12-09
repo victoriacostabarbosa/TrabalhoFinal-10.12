@@ -1,5 +1,4 @@
-/* 
-   Cores do tema Psíquico. Para mudar a cor da página inteira, altere aqui. */
+/* Cores do tema Psíquico. Para mudar a cor da página inteira, altere aqui. */
 :root {
     --psiquico: #c4a1e8;          /* cor principal (lilás) */
     --psiquico-forte: #8a5cc0;    /* tom mais forte, usado em destaques e sombras */
