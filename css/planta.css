@@ -14,6 +14,7 @@
 }
 
 .simbolo-tipo {
+<<<<<<< HEAD
     display: flex;
     flex-shrink: 0;
     align-items: center;
@@ -25,6 +26,19 @@
     background: radial-gradient(circle, #d3eedb 0%, var(--planta) 100%);
     box-shadow: 0 12px 30px rgba(63, 155, 92, 0.3);
     line-height: 1;
+=======
+    display: flex;              /* permite centralizar a imagem dentro */
+    flex-shrink: 0;             /* impede que o círculo seja espremido em telas estreitas */
+    align-items: center;        /* centraliza a imagem na vertical */
+    justify-content: center;    /* centraliza a imagem na horizontal */
+    width: 280px;               /* largura do círculo */
+    height: 280px;              /* altura do círculo (igual à largura) */
+    border: 6px solid var(--branco);   /* borda branca de 6px */
+    border-radius: 50%;         /* 50% transforma o quadrado em círculo */
+    background: radial-gradient(circle, #d3eedb 0%, var(--planta) 100%);  /* degradê do centro (verde bem claro) para a borda (verde) */
+    box-shadow: 0 12px 30px rgba(63, 155, 92, 0.3);   /* sombra suave embaixo do círculo */
+
+>>>>>>> origin/yas
 }
 
 .simbolo-tipo img {
@@ -65,11 +79,15 @@
     color: var(--planta-escuro);
 }
 
+<<<<<<< HEAD
 #sobre .texto-secao h2::after,
 #relacoes .titulo-secao h2::after,
 #exemplos .titulo-secao h2::after {
     background: linear-gradient(90deg, var(--planta-forte), var(--amarelo));
 }
+=======
+
+>>>>>>> origin/yas
 
 .cartao-planta:hover {
     border-color: var(--planta);
