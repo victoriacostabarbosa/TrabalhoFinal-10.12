@@ -1,1 +1,111 @@
-// Pagina da Equipe (Fotos e GitHub)
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nossa Equipe | Poké Busca</title>
+    <meta name="description"
+        content="Conheça a equipe CodeForge, responsável pelo desenvolvimento do portal Poké Busca.">
+    <link rel="stylesheet" href="css/global.css">
+    <script src="js/menu.js" defer></script>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="cabecalho">
+        <div class="conteudo-cabecalho conteiner">
+
+            <div class="conteiner-logotipo">
+                <a href="index.html" class="logotipo" aria-label="Poké Busca - início">
+                    <span class="marca-logotipo">◉</span>
+                    <span class="texto-logotipo">POKE <strong>BUSCA</strong></span>
+                </a>
+            </div>
+
+            <button class="botao-menu" id="botaoMenu" type="button" aria-label="Abrir menu" aria-expanded="false"
+                aria-controls="menuNavegacao">☰</button>
+
+            <nav class="navegacao" id="menuNavegacao" aria-label="Navegação principal">
+                <a href="index.html" data-tipo="inicio">Início</a>
+                <a href="pages/fogo.html" data-tipo="fogo">Fogo</a>
+                <a href="pages/agua.html" data-tipo="agua">Água</a>
+                <a href="pages/planta.html" data-tipo="planta">Planta</a>
+                <a href="pages/terra.html" data-tipo="terra">Terra</a>
+                <a href="pages/eletrico.html" data-tipo="eletrico">Elétrico</a>
+                <a href="pages/psiquico.html" data-tipo="psiquico">Psíquico</a>
+                <a href="equipe.html" data-tipo="inicio" aria-current="page">Nossa Equipe</a>
+            </nav>
+
+        </div>
+    </header>
+
+    <main>
+
+        <section class="destaque destaque-equipe" id="inicio">
+            <div class="conteiner">
+                <img class="logo-equipe" src="img/logo-codeforge.png" alt="Logotipo da equipe CodeForge">
+                <span class="subtitulo-destaque">NOSSA EQUIPE</span>
+                <h1>Conheça a CodeForge</h1>
+                <p>Somos o CodeForge, grupo de alunos do curso técnico de Desenvolvimento de Sistemas SESI-SENAI.</p>
+            </div>
+        </section>
+
+        <section class="secao-branca secao" id="integrantes">
+            <div class="conteiner">
+
+                <div class="titulo-secao">
+                    <h2>Integrantes</h2>
+                </div>
+
+                <div class="grade-equipe">
+
+                    <article class="cartao-membro">
+                        <img class="foto-membro" src="img/gabrielle.png" alt="Foto de Gabrielle Nascimento">
+                        <h3>Gabrielle Nascimento</h3>
+                    </article>
+
+                    <article class="cartao-membro">
+                        <img class="foto-membro" src="img/jose.png" alt="Foto de José Cordeiro">
+                        <h3>José Cordeiro</h3>
+                    </article>
+
+                    <article class="cartao-membro">
+                        <img class="foto-membro" src="img/larissa.png" alt="Foto de Larissa Tartarotti">
+                        <h3>Larissa Tartarotti</h3>
+                    </article>
+
+                    <article class="cartao-membro">
+                        <img class="foto-membro" src="img/vic.png" alt="Foto de Victoria Barbosa">
+                        <h3>Victoria Barbosa</h3>
+                    </article>
+
+                    <article class="cartao-membro">
+                        <img class="foto-membro" src="img/galico.png" alt="Foto de Yasmin Galico">
+                        <h3>Yasmin Galico</h3>
+                    </article>
+
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="rodape">
+        <div class="conteiner">
+            <p>2026 Poké Busca · Projeto desenvolvido para fins educacionais · Projeto Integrador</p>
+            <p>
+                Dados fornecidos pela <a href="https://pokeapi.co" target="_blank"
+                    rel="noopener noreferrer">PokéAPI</a>. Pokémon e seus personagens são marcas de seus
+                respectivos proprietários.
+            </p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
