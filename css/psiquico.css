@@ -38,7 +38,7 @@
     border-radius: 50%;
     background: radial-gradient(circle, #e6d6f6 0%, var(--psiquico) 100%);
     box-shadow: 0 12px 30px rgba(138, 92, 192, 0.3);
-    line-height: 1;
+    line-height: 1; /* altura de linha mínima, para não sobrar espaço ao redor de um emoji ou imagem */
 }
 
 .simbolo-tipo img {
