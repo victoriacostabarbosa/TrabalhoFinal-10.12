@@ -1,4 +1,4 @@
-:root {
+:root { /*serve para criar variáveis que podem ser usadas em várias partes do CSS.*/
     --fogo: #ff9b70;
     --fogo-forte: #e8542a;
     --fogo-escuro: #5c2815;
