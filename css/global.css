@@ -567,6 +567,7 @@ code {
     .secao-invertida .conteudo-secao {
         flex-direction: column-reverse;
     }
+    
 }
 
 @media (max-width: 800px) {
@@ -594,6 +595,13 @@ code {
     .destaque {
         padding-top: 175px;
     }
+
+    #sobre, 
+    #relacoes, 
+    #exemplos{
+        padding: 45px 0 55px;
+    }
+
 }
 
 @media (max-width: 520px) {
@@ -649,4 +657,11 @@ code {
         width: 150px;
         height: 150px;
     }
+
+    #sobre, 
+    #relacoes, 
+    #exemplos{
+        padding: 45px 0 55px;
+    }
+
 }
