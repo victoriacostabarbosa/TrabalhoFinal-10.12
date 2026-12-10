@@ -1,5 +1,5 @@
 :root { /*serve para criar variáveis que podem ser usadas em várias partes do CSS.*/
-    
+
     --fogo: #ff9b70;
     --fogo-forte: #e8542a;
     --fogo-escuro: #5c2815;
@@ -121,6 +121,7 @@
 
 .lista-tipos li { /*Essa parte estiliza cada item da lista, deixando o fundo laranja, 
     as bordas arredondadas e o texto menor e mais destacado */
+    /* LI Representa cada item da lista*/
 
     padding: 4px 14px; /* Define o espaçamento interno de cada item*/
     border-radius: 20px; /* Define o arredondamento dos cantos de cada item da lista */
