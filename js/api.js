@@ -87,6 +87,24 @@ async function carregarCartao(cartao) {
 // forEach percorre a lista e chama carregarCartao uma vez para cada cartão,
 // passando o cartão como parâmetro.
 // Como a função é assíncrona, os pedidos à API acontecem ao mesmo tempo.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+//botão novo
 const cartoes = Array.from(document.querySelectorAll('.cartao-pokemon'));
 const botaoNovosPokemon = document.querySelector('.botao-novos-pokemon');
 const grade = document.querySelector('.grade-exemplos');
