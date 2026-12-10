@@ -3,6 +3,8 @@
     --fogo-forte: #e8542a;
     --fogo-escuro: #5c2815;
     --fogo-claro: #fff0e8;
+    /*Essa parte define as variáveis de cores do tema fogo, para facilitar a utilização das 
+    mesmas cores em diferentes elementos do site.*/
 }
 
 
@@ -12,14 +14,15 @@
         radial-gradient(circle at 15% 20%, rgba(255, 155, 112, 0.35), transparent 40%),
         radial-gradient(circle at 85% 80%, rgba(232, 84, 42, 0.18), transparent 45%),
         linear-gradient(135deg, var(--fogo-claro), var(--branco), #fff7dc);
+    /*Essa parte estiliza a área principal de destaque, colocando espaços internos
+     e criando um fundo com degradês em tons de laranja e branco*/
 }
 
 .simbolo-tipo {
-    display: flex; /* /* Responsavel por criar uma pagina flexivel organizados em cards (ex: os elementos podem ser organizados em linha ou coluna sem 
-    ter necessariamente uma organização fixa */
-    align-items: center; /* Responsavel por alinhar os elementos ou itens dentro daquele card, nesse caso, o card do simbolo do tipo fogo */ 
+    display: flex; /*ativa o Flexbox para organizar os elementos em linhas ou colunas */
+    align-items: center; /* Responsavel por centralizar os elementos dentro do card, --- ex: o card do simbolo do tipo fogo */ 
     justify-content: center;
-    width: 280px; /*Define a largura da parte cicular que envolve o simbolo do tipo fogo*/
+    width: 280px; /*Define a largura da parte cicular*/
     height: 280px; /*Define a altura da parte cicular que envolve o simbolo do tipo fogo*/
     border: 6px solid var(--branco); /* delimita (com uma linha) a borda que envolve a imagem do simbolo*/
     border-radius: 50%;  /* Responsavel por deixar a borda do card circular */
