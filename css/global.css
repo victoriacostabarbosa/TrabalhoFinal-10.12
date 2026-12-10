@@ -68,7 +68,6 @@ code {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 20px;
     min-height: 70px;
     width: 100%;
     max-width: none;
@@ -134,7 +133,7 @@ code {
 
 
 .destaque {
-    padding: 100px 0;
+    padding: 150px 0;
     background:
         radial-gradient(circle at 15% 20%, rgba(245, 197, 66, 0.25), transparent 40%),
         radial-gradient(circle at 85% 80%, rgba(57, 111, 159, 0.18), transparent 45%),
@@ -543,13 +542,10 @@ code {
     font-size: 14px;
     font-weight: 600;
     text-decoration: none;
-    transition: background 0.2s ease, transform 0.2s ease;
 }
 
-.botao-github:hover,
-.botao-github:focus-visible {
+.botao-github:hover{
     background: var(--azul);
-    transform: translateY(-2px);
 }
 
 @media (max-width: 960px) {
@@ -589,6 +585,7 @@ code {
     .secao-invertida .conteudo-secao {
         flex-direction: column-reverse;
     }
+    
 }
 
 @media (max-width: 800px) {
@@ -616,6 +613,13 @@ code {
     .destaque {
         padding-top: 175px;
     }
+
+    #sobre, 
+    #relacoes, 
+    #exemplos{
+        padding: 45px 0 55px;
+    }
+
 }
 
 @media (max-width: 520px) {
@@ -671,4 +675,11 @@ code {
         width: 150px;
         height: 150px;
     }
+
+    #sobre, 
+    #relacoes, 
+    #exemplos{
+        padding: 45px 0 55px;
+    }
+
 }
