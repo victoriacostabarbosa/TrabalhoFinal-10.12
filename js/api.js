@@ -87,4 +87,66 @@ async function carregarCartao(cartao) {
 // forEach percorre a lista e chama carregarCartao uma vez para cada cartão,
 // passando o cartão como parâmetro.
 // Como a função é assíncrona, os pedidos à API acontecem ao mesmo tempo.
-document.querySelectorAll('.cartao-pokemon').forEach(carregarCartao);
+const cartoes = Array.from(document.querySelectorAll('.cartao-pokemon'));
+const botaoNovosPokemon = document.querySelector('.botao-novos-pokemon');
+const grade = document.querySelector('.grade-exemplos');
+
+if (botaoNovosPokemon) {
+  botaoNovosPokemon.disabled = true;
+}
+
+const carregamentoInicial = Promise.all(cartoes.map(carregarCartao));
+
+if (grade && botaoNovosPokemon) {
+  carregamentoInicial.then(() => {
+    botaoNovosPokemon.disabled = false;
+  });
+
+  const tipoPokemon = grade.dataset.tipoPokemon;
+  const idsExibidos = new Set(
+    cartoes.map((cartao) => Number(cartao.querySelector('.numero-id').dataset.numero))
+  );
+
+  botaoNovosPokemon.addEventListener('click', async () => {
+    botaoNovosPokemon.disabled = true;
+    botaoNovosPokemon.textContent = 'Carregando...';
+
+    try {
+      const resposta = await fetch(`https://pokeapi.co/api/v2/type/${encodeURIComponent(tipoPokemon)}`);
+      if (!resposta.ok) {
+        throw new Error('Não foi possível buscar Pokémon desse tipo.');
+      }
+
+      const dadosTipo = await resposta.json();
+      const candidatos = dadosTipo.pokemon
+        .map(({ pokemon }) => Number(pokemon.url.split('/').filter(Boolean).pop()))
+        .filter((id) => Number.isInteger(id) && id > 0 && !idsExibidos.has(id));
+
+      for (let indice = candidatos.length - 1; indice > 0; indice -= 1) {
+        const indiceAleatorio = Math.floor(Math.random() * (indice + 1));
+        [candidatos[indice], candidatos[indiceAleatorio]] =
+          [candidatos[indiceAleatorio], candidatos[indice]];
+      }
+
+      if (candidatos.length < cartoes.length) {
+        throw new Error('Não há mais seis Pokémon novos desse tipo para exibir.');
+      }
+
+      const novosIds = candidatos.slice(0, cartoes.length);
+      novosIds.forEach((id, indice) => {
+        idsExibidos.add(id);
+        const elementoId = cartoes[indice].querySelector('.numero-id');
+        elementoId.dataset.numero = String(id);
+        elementoId.textContent = '';
+      });
+
+      await Promise.all(cartoes.map(carregarCartao));
+    } catch (erro) {
+      const mensagem = erro instanceof Error ? erro.message : 'Erro inesperado ao carregar Pokémon.';
+      alert(mensagem);
+    } finally {
+      botaoNovosPokemon.disabled = false;
+      botaoNovosPokemon.textContent = 'Carregar outros 6 Pokémon';
+    }
+  });
+}
