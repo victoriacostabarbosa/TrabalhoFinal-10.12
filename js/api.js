@@ -72,7 +72,6 @@ async function carregarCartao(cartao) {
 
     // alt é o texto alternativo da imagem, lido por leitores de tela.
     imagem.alt = pokemon.name;
-<<<<<<< HEAD
 
   // ---------- 5. Se algo deu errado ----------
   // "erro" guarda o que aconteceu. erro.message é a mensagem, como
@@ -89,77 +88,3 @@ async function carregarCartao(cartao) {
 // passando o cartão como parâmetro.
 // Como a função é assíncrona, os pedidos à API acontecem ao mesmo tempo.
 document.querySelectorAll('.cartao-pokemon').forEach(carregarCartao);
-=======
-    return true;
-  } catch (erro) {
-    nome.textContent = erro instanceof Error ? erro.message : 'Erro ao carregar Pokémon.';
-    return false;
-  }
-}
-
-const cartoes = Array.from(document.querySelectorAll('.cartao-pokemon'));
-const grade = document.querySelector('.grade-exemplos');
-const botaoNovosPokemon = document.querySelector('.botao-novos-pokemon');
-
-if (botaoNovosPokemon) {
-  botaoNovosPokemon.disabled = true;
-}
-
-const carregamentoInicial = Promise.all(cartoes.map(carregarCartao));
-
-if (grade && botaoNovosPokemon) {
-  carregamentoInicial.then(() => {
-    botaoNovosPokemon.disabled = false;
-  });
-
-  const tipoPokemon = grade.dataset.tipoPokemon;
-  const idsExibidos = new Set(
-    cartoes.map((cartao) => Number(cartao.querySelector('.numero-id').dataset.numero))
-  );
-
-  botaoNovosPokemon.addEventListener('click', async () => {
-    botaoNovosPokemon.disabled = true;
-    botaoNovosPokemon.textContent = 'Carregando...';
-
-    try {
-      const resposta = await fetch(`https://pokeapi.co/api/v2/type/${encodeURIComponent(tipoPokemon)}`);
-      if (!resposta.ok) {
-        throw new Error('Não foi possível buscar Pokémon desse tipo.');
-      }
-
-      const dadosTipo = await resposta.json();
-      const candidatos = dadosTipo.pokemon
-        .map(({ pokemon }) => Number(pokemon.url.split('/').filter(Boolean).pop()))
-        .filter((id) => Number.isInteger(id) && id > 0 && !idsExibidos.has(id));
-
-      for (let indice = candidatos.length - 1; indice > 0; indice -= 1) {
-        const indiceAleatorio = Math.floor(Math.random() * (indice + 1));
-        [candidatos[indice], candidatos[indiceAleatorio]] =
-          [candidatos[indiceAleatorio], candidatos[indice]];
-      }
-
-      if (candidatos.length < cartoes.length) {
-        throw new Error('Não há mais seis Pokémon novos desse tipo para exibir.');
-      }
-
-      const novosIds = candidatos.slice(0, cartoes.length);
-      novosIds.forEach((id) => idsExibidos.add(id));
-
-      cartoes.forEach((cartao, indice) => {
-        cartao.querySelector('.numero-id').dataset.numero = String(novosIds[indice]);
-      });
-
-      const resultados = await Promise.all(cartoes.map(carregarCartao));
-      if (resultados.some((carregado) => !carregado)) {
-        alert('Alguns Pokémon não puderam ser carregados. Tente novamente.');
-      }
-    } catch (erro) {
-      const mensagem = erro instanceof Error ? erro.message : 'Erro inesperado ao carregar Pokémon.';
-      alert(mensagem);
-    } finally {
-      botaoNovosPokemon.disabled = false;
-      botaoNovosPokemon.textContent = 'Carregar outros 6 Pokémon';
-    }
-  });
-}
->>>>>>> ze
