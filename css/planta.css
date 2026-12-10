@@ -6,7 +6,7 @@
 }
 
 .destaque-planta {
-    padding: 150px 0 100px;
+    padding: 150px 0 100px; 
     background:
         radial-gradient(circle at 15% 20%, rgba(129, 201, 149, 0.40), transparent 40%),
         radial-gradient(circle at 85% 80%, rgba(63, 155, 92, 0.20), transparent 45%),
@@ -100,15 +100,20 @@
     font-weight: 600;
 }
 
+.cartao-pokemon{
+    border: 6px solid var(--planta-forte);
+}
+
+
 @media (max-width: 960px) {
     .destaque-planta {
-        padding: 130px 0 70px;
+        padding: 175px 0 55px;
     }
 }
 
 @media (max-width: 520px) {
     .destaque-planta {
-        padding: 150px 0 55px;
+        padding: 175px 0 55px;
     }
 
     .simbolo-tipo {

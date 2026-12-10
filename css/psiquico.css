@@ -115,6 +115,11 @@
     font-weight: 600;
 }
 
+.cartao-pokemon{
+    border: 6px solid var(--psiquico-forte);
+}
+
+
 @media (max-width: 960px) {
     .destaque-psiquico {
         padding: 130px 0 70px;
@@ -172,7 +177,7 @@
     color: var(--psiquico-forte);        /* texto roxo */
 }
 
-/* ===== TÍTULO PRINCIPAL (h1) da faixa do topo ===== */
+/* ===== TÍTULO PRINCIPAL (h1) da faixa do topo =-==== */
 .destaque-psiquico h1 {
     color: var(--psiquico-escuro);       /* roxo escuro */
 }
@@ -180,7 +185,7 @@
 /* ===== BOTÃO "Conhecer o elemento" ===== */
 .botao-psiquico {
     background: linear-gradient(135deg, var(--psiquico), var(--psiquico-forte));   /* degradê diagonal de lilás a roxo */
-    box-shadow: 0 6px 16px rgba(138, 92, 192, 0.35);                               /* sombra roxa */
+    box-shadow: 0 6px 16px rgba(138, 92, 192, 0.35);                 /* sombra roxa  no botao*/
 }
 
 /* Quando o mouse passa por cima: a sombra cresce */
@@ -251,14 +256,14 @@
 /* Tablet (até 960px): menos espaço na faixa do topo */
 @media (max-width: 960px) {
     .destaque-psiquico {
-        padding: 130px 0 70px;
+        padding: 175px 0 55px;
     }
 }
 
 /* Celular (até 520px): reduz espaços e tamanhos */
 @media (max-width: 520px) {
     .destaque-psiquico {
-        padding: 110px 0 55px;       /* ainda menos espaço na faixa */
+        padding: 175px 0 55px;       /* ainda menos espaço na faixa */
     }
 
     .simbolo-tipo {
