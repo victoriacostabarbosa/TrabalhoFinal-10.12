@@ -1,5 +1,4 @@
-/* 
-   Cores do tema Psíquico. Para mudar a cor da página inteira, altere aqui. */
+/* Cores do tema Psíquico. Para mudar a cor da página inteira, altere aqui. */
 :root {
     --psiquico: #c4a1e8;          /* cor principal (lilás) */
     --psiquico-forte: #8a5cc0;    /* tom mais forte, usado em destaques e sombras */
@@ -31,7 +30,6 @@
 
 .simbolo-tipo {
     display: flex;
-    flex-shrink: 0;
     align-items: center;
     justify-content: center;
     width: 280px;
@@ -40,7 +38,7 @@
     border-radius: 50%;
     background: radial-gradient(circle, #e6d6f6 0%, var(--psiquico) 100%);
     box-shadow: 0 12px 30px rgba(138, 92, 192, 0.3);
-    line-height: 1;
+    line-height: 1; /* altura de linha mínima, para não sobrar espaço ao redor de um emoji ou imagem */
 }
 
 .simbolo-tipo img {
@@ -117,6 +115,11 @@
     font-weight: 600;
 }
 
+.cartao-pokemon{
+    border: 6px solid var(--psiquico-forte);
+}
+
+
 @media (max-width: 960px) {
     .destaque-psiquico {
         padding: 130px 0 70px;
@@ -174,7 +177,7 @@
     color: var(--psiquico-forte);        /* texto roxo */
 }
 
-/* ===== TÍTULO PRINCIPAL (h1) da faixa do topo ===== */
+/* ===== TÍTULO PRINCIPAL (h1) da faixa do topo =-==== */
 .destaque-psiquico h1 {
     color: var(--psiquico-escuro);       /* roxo escuro */
 }
@@ -182,7 +185,7 @@
 /* ===== BOTÃO "Conhecer o elemento" ===== */
 .botao-psiquico {
     background: linear-gradient(135deg, var(--psiquico), var(--psiquico-forte));   /* degradê diagonal de lilás a roxo */
-    box-shadow: 0 6px 16px rgba(138, 92, 192, 0.35);                               /* sombra roxa */
+    box-shadow: 0 6px 16px rgba(138, 92, 192, 0.35);                 /* sombra roxa  no botao*/
 }
 
 /* Quando o mouse passa por cima: a sombra cresce */
@@ -253,14 +256,14 @@
 /* Tablet (até 960px): menos espaço na faixa do topo */
 @media (max-width: 960px) {
     .destaque-psiquico {
-        padding: 130px 0 70px;
+        padding: 175px 0 55px;
     }
 }
 
 /* Celular (até 520px): reduz espaços e tamanhos */
 @media (max-width: 520px) {
     .destaque-psiquico {
-        padding: 110px 0 55px;       /* ainda menos espaço na faixa */
+        padding: 175px 0 55px;       /* ainda menos espaço na faixa */
     }
 
     .simbolo-tipo {

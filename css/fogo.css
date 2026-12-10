@@ -1,124 +1,158 @@
-:root {
+:root { /*serve para criar variáveis que podem ser usadas em várias partes do CSS.*/
+
     --fogo: #ff9b70;
     --fogo-forte: #e8542a;
     --fogo-escuro: #5c2815;
     --fogo-claro: #fff0e8;
+    /*Essa parte define as variáveis de cores do tema fogo, para facilitar a utilização das 
+    mesmas cores em diferentes elementos do site.*/
 }
 
 
-.destaque-fogo {
-    padding: 150px 0 100px;
+.destaque-fogo { /*Essa parte estiliza a área principal de destaque, colocando espaços
+     internos e criando um fundo com degradês em tons de laranja e branco*/
+
+    padding: 150px 0 100px;/* Define o espaçamento interno da seção de destaque */
     background:
         radial-gradient(circle at 15% 20%, rgba(255, 155, 112, 0.35), transparent 40%),
         radial-gradient(circle at 85% 80%, rgba(232, 84, 42, 0.18), transparent 45%),
         linear-gradient(135deg, var(--fogo-claro), var(--branco), #fff7dc);
+    /*Essa parte estiliza a área principal de destaque, colocando espaços internos
+     e criando um fundo com degradês em tons de laranja e branco*/
 }
 
-.simbolo-tipo {
-    display: flex;
-    flex-shrink: 0;
-    align-items: center;
+.simbolo-tipo { /*Cria um círculo para colocar o símbolo do elemento. Ela centraliza o conteúdo, 
+    define o tamanho, coloca uma borda branca, um fundo em degradê e uma sombra*/
+
+    display: flex; /*ativa o Flexbox para organizar os elementos em linhas ou colunas */
+    align-items: center; /* Responsavel por centralizar os elementos dentro do card, --- ex: o card do simbolo do tipo fogo */
     justify-content: center;
-    width: 280px;
-    height: 280px;
-    border: 6px solid var(--branco);
-    border-radius: 50%;
+    width: 280px; /*Define a largura da parte cicular */
+    height: 280px; /*Define a altura da parte cicular */
+    border: 6px solid var(--branco); /* cria uma borda branca*/
+    border-radius: 50%; /* deixa o elemento redondo. */
     background: radial-gradient(circle, #ffd9c4 0%, var(--fogo) 100%);
-    box-shadow: 0 12px 30px rgba(232, 84, 42, 0.3);
-    line-height: 1;
+    box-shadow: 0 12px 30px rgba(232, 84, 42, 0.3); /* Adiciona uma sombra */
+
 }
 
-.simbolo-tipo img {
-    width: 240px;
-    height: 240px;
-    object-fit: contain;
+.simbolo-tipo img { /*Essa parte controla o tamanho da imagem dentro do círculo 
+    e evita que ela seja cortada ou fique deformada */
+
+    width: 240px; /* Define a largura da imagem*/
+    height: 240px; /* Define a altura da imagem */
+    object-fit: contain; /* faz a imagem caber no espaço sem cortar ou deformar */
 }
 
-.simbolo-alternativo {
-    font-size: 130px;
-}
 
-.etiqueta-fogo {
+.etiqueta-fogo { /* Essa classe estiliza a etiqueta, colocando um fundo laranja 
+    claro e o texto em um laranja mais forte*/
+
     background: var(--fogo-claro);
     color: var(--fogo-forte);
 }
 
-.destaque-fogo h1 {
-    color: var(--fogo-escuro);
+.destaque-fogo h1 { /* Essa parte muda a cor do título principal da área de
+     destaque para um tom mais escuro*/
+     
+    color: var(--fogo-escuro); /* Responsavel por definir a cor do texto do titulo da seção de destaque */
 }
 
-.botao-fogo {
+.botao-fogo { /* Essa classe personaliza o botão com um degradê em tons 
+    de laranja e adiciona uma sombra para dar destaque*/
+    
     background: linear-gradient(135deg, var(--fogo), var(--fogo-forte));
+    /* Responsavel por definir a cor de fundo do botão principal  (conhecer o elementos */
     box-shadow: 0 6px 16px rgba(232, 84, 42, 0.35);
+    /* Adiciona uma sombra ao botão principal */
 }
 
-.botao-fogo:hover {
+.botao-fogo:hover { /* Cria um efeito quando o usuário passa o mouse 
+    em cima do botão, deixando a sombra mais forte*/
+
     box-shadow: 0 10px 22px rgba(232, 84, 42, 0.45);
+    /* Responsavel por adicionar uma sombra ao botão principal quando o mouse passa por cima */
 }
 
 .imagem-fogo {
     background: radial-gradient(circle, var(--branco) 55%, var(--fogo-claro));
+    /* 55 % indica onde termina a primeira cor do degradê */
 }
 
-#sobre .texto-secao h2,
+/*Essa parte seleciona os títulos das seçõeS, deixando todos com a mesma cor escura*/
+#sobre .texto-secao h2, /* Identificam seções do HTML */
 #relacoes .titulo-secao h2,
 #exemplos .titulo-secao h2 {
-    color: var(--fogo-escuro);
+    color: var(--fogo-escuro); /* Responsavel por definir a cor do texto dos titulos e subtitulos */
 }
 
+
+/* Essa parte personaliza o detalhe que aparece abaixo dos títulos, colocando um degradê de laranja com amarelo*/
+/* AFTER: cria um elemento visual depois do título*/
 #sobre .texto-secao h2::after,
 #relacoes .titulo-secao h2::after,
 #exemplos .titulo-secao h2::after {
-    background: linear-gradient(90deg, var(--fogo-forte), var(--amarelo));
+    background: linear-gradient(90deg, var(--fogo-forte), var(--amarelo)); /*define a direção horizontal do degradê*/
 }
 
-.cartao-fogo:hover {
+.cartao-fogo:hover { /* Quando o usuário passa o mouse em cima docartão, a borda muda para a cor principal do tema*/
     border-color: var(--fogo);
 }
 
-.cartao-fogo .etiqueta-info {
+.cartao-fogo .etiqueta-info { /* Essa parte muda as cores das etiquetas que ficam dentro dos cartões.*/
     background: var(--fogo-claro);
     color: var(--fogo-forte);
 }
 
-.cartao-fogo h3 {
+.cartao-fogo h3 { /* Essa parte deixa os títulos dos cartões na cor escura do tema fogo*/
     color: var(--fogo-escuro);
+    /* Define cor do titulo de cada mini card ( forte contra, fraco contra, resistente a, vulneravel a) */
 }
 
-.lista-tipos {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
-    margin-top: 16px;
-    list-style: none;
+.lista-tipos { /* Essa parte organiza os tipos em uma lista flexível, com espaços 
+    entre os itens e sem as bolinhas tradicionais*/
+
+    display: flex; /* Organiza os itens usando Flexbox */
+    flex-wrap: wrap; /* Permite que os itens passem para a linha de baixo quando não houver espaço*/
+    gap: 8px; /* Define o espaçamento entre os itens*/
+    margin-top: 16px; /* Cria uma margem acima da lista */
+    list-style: none; /* Remove as bolinhas da lista */
 }
 
-.lista-tipos li {
-    padding: 4px 14px;
-    border-radius: 20px;
+.lista-tipos li { /*Essa parte estiliza cada item da lista, deixando o fundo laranja, 
+    as bordas arredondadas e o texto menor e mais destacado */
+    /* LI Representa cada item da lista*/
+
+    padding: 4px 14px; /* Define o espaçamento interno de cada item*/
+    border-radius: 20px; /* Define o arredondamento dos cantos de cada item da lista */
     background: var(--fogo);
-    color: var(--fogo-escuro);
-    font-size: 14px;
-    font-weight: 600;
+    color: var(--fogo-escuro); /* Define a cor do texto de cada item da lista */
+    font-size: 14px; /* Responsavel por definir o tamanho da fonte*/
+    font-weight: 600; /* Responsavel por definir a grossura da fonte */
 }
+
+.cartao-pokemon {
+    border: 6px solid var(--fogo-forte);
+}
+
 
 @media (max-width: 960px) {
     .destaque-fogo {
-        padding: 130px 0 70px;
+        padding: 175px 0 55px;
     }
 }
 
 @media (max-width: 520px) {
     .destaque-fogo {
-        padding: 150px 0 55px;
+        padding: 175px 0 55px;
     }
-v
+    
     .simbolo-tipo {
         width: 210px;
         height: 210px;
     }
 
-    .simbolo-tipo img {
+    .simbolo-tipo img { 
         width: 160px;
         height: 160px;
     }
