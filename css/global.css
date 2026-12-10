@@ -212,6 +212,7 @@ code {
 
 .titulo-secao h2::after,
 .texto-secao h2::after {
+    content: "";
     display: block;
     width: 60px;
     height: 4px;
