@@ -110,16 +110,16 @@
 
 
 @media (max-width: 960px) {
-    .destaque-fogo {
+    .destaque {
         padding: 175px 0 55px;
     }
 }
 
 @media (max-width: 520px) {
-    .destaque-fogo {
+    .destaque {
         padding: 175px 0 55px;
     }
-v
+
     .simbolo-tipo {
         width: 210px;
         height: 210px;
