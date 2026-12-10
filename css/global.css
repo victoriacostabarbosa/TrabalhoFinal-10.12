@@ -621,7 +621,12 @@ code {
 
     #sobre, 
     #relacoes, 
-    #exemplos{
+    #exemplos,
+    #projeto,
+    #pokeapi,
+    #tecnologias,
+    #responsivo,
+    #contato{
         padding: 45px 0 55px;
     }
 
@@ -687,7 +692,12 @@ code {
 
     #sobre, 
     #relacoes, 
-    #exemplos{
+    #exemplos,
+    #projeto,
+    #pokeapi,
+    #tecnologias,
+    #responsivo,
+    #contato{
         padding: 45px 0 55px;
     }
 
