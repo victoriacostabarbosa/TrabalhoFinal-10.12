@@ -107,13 +107,13 @@
 
 @media (max-width: 960px) {
     .destaque-terra {
-        padding: 130px 0 70px;
+        padding: 175px 0 55px;  
     }
 }
 
 @media (max-width: 520px) {
     .destaque-terra {
-        padding: 150px 0 55px;
+        padding: 175px 0 55px;
     }
 
     .simbolo-tipo {

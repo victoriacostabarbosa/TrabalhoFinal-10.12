@@ -257,14 +257,14 @@
 /* Tablet (até 960px): menos espaço na faixa do topo */
 @media (max-width: 960px) {
     .destaque-psiquico {
-        padding: 130px 0 70px;
+        padding: 175px 0 55px;
     }
 }
 
 /* Celular (até 520px): reduz espaços e tamanhos */
 @media (max-width: 520px) {
     .destaque-psiquico {
-        padding: 110px 0 55px;       /* ainda menos espaço na faixa */
+        padding: 175px 0 55px;       /* ainda menos espaço na faixa */
     }
 
     .simbolo-tipo {

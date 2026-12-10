@@ -96,13 +96,13 @@
 
 @media (max-width: 960px) {
     .destaque {
-        padding: 130px 0 70px;
+        padding: 175px 0 55px;
     }
 }
 
 @media (max-width: 520px) {
     .destaque {
-        padding: 150px 0 55px;
+        padding: 175px 0 55px;
     }
 
     .simbolo-tipo {
