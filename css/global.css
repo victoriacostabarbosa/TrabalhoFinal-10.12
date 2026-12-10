@@ -107,6 +107,7 @@ code {
 .navegacao {
     display: flex;
     gap: 6px;
+    background: var(--branco);
 }
 
 .navegacao a {
