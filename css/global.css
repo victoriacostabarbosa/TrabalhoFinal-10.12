@@ -495,9 +495,8 @@ code {
     align-items: center;
     justify-content: center;
     width: 210px;
-    height: 210px;
+    min-height: 260px;
     padding: 16px;
-    overflow: hidden;
     border: 1px solid var(--borda);
     border-radius: var(--raio);
     background: var(--branco);
@@ -528,6 +527,31 @@ code {
     font-family: "Playfair Display", Georgia, serif;
     font-size: 17px;
     line-height: 1.3;
+}
+
+.funcao-membro {
+    margin-top: 8px;
+    color: var(--cinza);
+    font-size: 14px;
+    line-height: 1.45;
+}
+
+.botao-github {
+    margin-top: 14px;
+    padding: 8px 16px;
+    border-radius: 6px;
+    background: var(--azul-escuro);
+    color: var(--branco);
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.botao-github:hover,
+.botao-github:focus-visible {
+    background: var(--azul);
+    transform: translateY(-2px);
 }
 
 @media (max-width: 960px) {
