@@ -145,13 +145,13 @@
     .destaque-fogo {
         padding: 175px 0 55px;
     }
-v
+    
     .simbolo-tipo {
         width: 210px;
         height: 210px;
     }
 
-    .simbolo-tipo img { /* Define o tamanho da imagem dentro do círculo */
+    .simbolo-tipo img { 
         width: 160px;
         height: 160px;
     }
