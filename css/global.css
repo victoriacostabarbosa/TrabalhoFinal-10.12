@@ -586,6 +586,10 @@ code {
     .secao-invertida .conteudo-secao {
         flex-direction: column-reverse;
     }
+
+    .conteudo-cabecalho {
+        position: absolute;
+    }
     
 }
 
@@ -619,6 +623,10 @@ code {
     #relacoes, 
     #exemplos{
         padding: 45px 0 55px;
+    }
+
+    .conteudo-cabecalho {
+        position: absolute;
     }
 
 }
@@ -681,6 +689,10 @@ code {
     #relacoes, 
     #exemplos{
         padding: 45px 0 55px;
+    }
+
+    .conteudo-cabecalho {
+        position: absolute;
     }
 
 }
