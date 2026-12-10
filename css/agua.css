@@ -23,7 +23,7 @@
     border: 6px solid var(--branco); /* delimita (com uma linha) a borda que envolve a imagem do simbolo*/
     border-radius: 50%; /* Responsavel por deixar a borda do card circular */
     background: radial-gradient(circle, #cfe6fa, var(--agua));
-    box-shadow: 0 12px 30px rgba(59, 143, 214, 0.3); /* Adiciona uma sombra ao redor do card, nesse caso, ao redor do simbolo de agua  */
+    box-shadow: 0 12px 30px rgba(59, 143, 214, 0.3); /* Adiciona uma sombra ao redor do card, nesse caso, ao redor do simbolo de agua  */ 
 }
 
 .simbolo-tipo img {

@@ -1,4 +1,5 @@
-async function carregarCartao(cartao) {
+async function carregarCartao(cartao) { /*define uma função que recebe um parâmetro chamado cartao, que é o elemento HTML do cartão.*/
+  /*marca a função como assíncrona. Isso permite usar await dentro dela e faz a função sempre devolver uma Promise.*/
   const id = cartao.querySelector('.numero-id');
   const nome = cartao.querySelector('.pokemon-nome');
   const imagem = cartao.querySelector('.imagem-pokemon');

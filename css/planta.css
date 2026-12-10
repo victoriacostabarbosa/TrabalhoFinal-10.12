@@ -6,7 +6,7 @@
 }
 
 .destaque-planta {
-    padding: 150px 0 100px;
+    padding: 150px 0 100px; 
     background:
         radial-gradient(circle at 15% 20%, rgba(129, 201, 149, 0.40), transparent 40%),
         radial-gradient(circle at 85% 80%, rgba(63, 155, 92, 0.20), transparent 45%),
