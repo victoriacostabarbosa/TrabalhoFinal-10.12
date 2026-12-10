@@ -25,7 +25,7 @@ async function carregarCartao(cartao) {
   // ---------- 3. Tentar buscar os dados ----------
   // try/catch: o código dentro do "try" é executado normalmente.
   // Se der qualquer erro nele, o programa pula para o "catch" em vez de quebrar.
-  try {
+  try { /* verifica se o servidor esta funcionando*/
 
     // fetch envia o pedido para a API.
     // await faz o código esperar a resposta chegar antes de seguir para a próxima linha.
