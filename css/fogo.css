@@ -7,7 +7,7 @@
 
 
 .destaque-fogo {
-    padding: 150px 0 100px;
+    padding: 150px 0 100px; /* Define o espaçamento interno da seção de destaque */
     background:
         radial-gradient(circle at 15% 20%, rgba(255, 155, 112, 0.35), transparent 40%),
         radial-gradient(circle at 85% 80%, rgba(232, 84, 42, 0.18), transparent 45%),
@@ -15,27 +15,26 @@
 }
 
 .simbolo-tipo {
-    display: flex;
-    align-items: center;
+    display: flex; /* /* Responsavel por criar uma pagina flexivel organizados em cards (ex: os elementos podem ser organizados em linha ou coluna sem 
+    ter necessariamente uma organização fixa */
+    align-items: center; /* Responsavel por alinhar os elementos ou itens dentro daquele card, nesse caso, o card do simbolo do tipo fogo */ 
     justify-content: center;
-    width: 280px;
-    height: 280px;
-    border: 6px solid var(--branco);
-    border-radius: 50%;
-    background: radial-gradient(circle, #ffd9c4 0%, var(--fogo) 100%);
-    box-shadow: 0 12px 30px rgba(232, 84, 42, 0.3);
-    line-height: 1;
+    width: 280px; /*Define a largura da parte cicular que envolve o simbolo do tipo fogo*/
+    height: 280px; /*Define a altura da parte cicular que envolve o simbolo do tipo fogo*/
+    border: 6px solid var(--branco); /* delimita (com uma linha) a borda que envolve a imagem do simbolo*/
+    border-radius: 50%;  /* Responsavel por deixar a borda do card circular */
+    background: radial-gradient(circle, #ffd9c4 0%, var(--fogo) 100%); 
+    box-shadow: 0 12px 30px rgba(232, 84, 42, 0.3); /* Adiciona uma sombra ao redor do card, nesse caso, ao redor do simbolo de fogo */
+   
 }
 
 .simbolo-tipo img {
-    width: 240px;
-    height: 240px;
-    object-fit: contain;
+   width: 240px; /* Define a largura da imagem do simbolo do tipo agua */
+    height: 240px; /* Define a altura da imagem do simbolo do tipo agua */
+    object-fit: contain; /* Faz com que a imagem de se encaixe dentro do card circular, ajustando e mantendo suas proporções originais, sem distorção*/
 }
 
-.simbolo-alternativo {
-    font-size: 130px;
-}
+
 
 .etiqueta-fogo {
     background: var(--fogo-claro);
@@ -43,62 +42,63 @@
 }
 
 .destaque-fogo h1 {
-    color: var(--fogo-escuro);
+    color: var(--fogo-escuro); /* Responsavel por definir a cor do texto do titulo da seção de destaque */
 }
 
 .botao-fogo {
-    background: linear-gradient(135deg, var(--fogo), var(--fogo-forte));
-    box-shadow: 0 6px 16px rgba(232, 84, 42, 0.35);
+    background: linear-gradient(135deg, var(--fogo), var(--fogo-forte)); /* Responsavel por definir a cor de fundo do botão principal  (conhecer o elementos */
+    box-shadow: 0 6px 16px rgba(232, 84, 42, 0.35); /* Adiciona uma sombra ao botão principal */
 }
 
 .botao-fogo:hover {
-    box-shadow: 0 10px 22px rgba(232, 84, 42, 0.45);
+    box-shadow: 0 10px 22px rgba(232, 84, 42, 0.45); /* Responsavel por adicionar uma sombra ao botão principal quando o mouse passa por cima */
 }
 
 .imagem-fogo {
-    background: radial-gradient(circle, var(--branco) 55%, var(--fogo-claro));
+    background: radial-gradient(circle, var(--branco) 55%, var(--fogo-claro)); /* Responsavel por definir a cor de fundo da imagem de destaque  ( imagem do sobre) */
 }
 
 #sobre .texto-secao h2,
 #relacoes .titulo-secao h2,
 #exemplos .titulo-secao h2 {
-    color: var(--fogo-escuro);
+    color: var(--fogo-escuro); /* Responsavel por definir a cor do texto dos titulos e subtitulos especificados */
 }
 
 #sobre .texto-secao h2::after,
 #relacoes .titulo-secao h2::after,
 #exemplos .titulo-secao h2::after {
-    background: linear-gradient(90deg, var(--fogo-forte), var(--amarelo));
+    background: linear-gradient(90deg, var(--fogo-forte), var(--amarelo)); /* Responsavel por definir a cor da linha que fica abaixo do titulo das seções especificadas */
 }
 
 .cartao-fogo:hover {
-    border-color: var(--fogo);
+    border-color: var(--fogo); /* Responsavel por definir a cor da borda quando o mouse passa por cima dos cards de informação e exemplo */
 }
 
 .cartao-fogo .etiqueta-info {
-    background: var(--fogo-claro);
-    color: var(--fogo-forte);
+    background: var(--fogo-claro); /* Responsavel por definir a cor de fundo das etiquetas de informação dentro dos cards de fogo */
+    color: var(--fogo-forte); /* Responsavel por definir a cor do texto das etiquetas de informação dentro dos cards de fogo */
 }
 
 .cartao-fogo h3 {
-    color: var(--fogo-escuro);
+    color: var(--fogo-escuro); /* Define cor do titulo de cada mini card ( forte contra, fraco contra, resistente a, vulneravel a) */
 }
 
 .lista-tipos {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
-    margin-top: 16px;
-    list-style: none;
+    display: flex; /* Responsavel por criar uma pagina flexivel organizados em cards (ex: os elementos podem ser organizados em linha ou coluna sem 
+    ter necessariamente uma organização fixa, nesse caso, em linha) */
+    flex-wrap: wrap; /* Responsavel por permitir que os itens se encaixem dentro do card, se alinhando em uma nova linha, caso não caibam na linha atual */
+    gap: 8px; /* Define o espaçamento entre os itens*/
+    margin-top: 16px; /* define a margem superior, ou seja, o espaço que será deixado acima da lista de tipos */
+    list-style: none; /*O list-style: none é responsavel por remover os marcadores padrão de listas (como as bolinhas de <ul> ou os números de <ol>), deixando apenas o conteúdo de cada item*/
 }
 
 .lista-tipos li {
-    padding: 4px 14px;
-    border-radius: 20px;
-    background: var(--fogo);
-    color: var(--fogo-escuro);
-    font-size: 14px;
-    font-weight: 600;
+    padding: 4px 14px;  /* Define o espaçamento interno de cada item*/
+    border-radius: 20px; /* Define o arredondamento dos cantos de cada item da lista */
+    background: var(--fogo); /* Define a cor de fundo de cada item da lista */
+    color: var(--fogo-escuro); /* Define a cor do texto de cada item da lista */
+    font-size: 14px; /* Responsavel por definir o tamanho da fonte*/
+    font-weight: 600; /* Responsavel por definir a espessura da fonte, nesse caso, deixando o texto mais grosso */
 }
 
 @media (max-width: 960px) {
