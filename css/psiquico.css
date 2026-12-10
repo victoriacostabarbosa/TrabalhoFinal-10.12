@@ -116,6 +116,11 @@
     font-weight: 600;
 }
 
+.cartao-pokemon{
+    border: 6px solid var(--psiquico-forte);
+}
+
+
 @media (max-width: 960px) {
     .destaque-psiquico {
         padding: 130px 0 70px;

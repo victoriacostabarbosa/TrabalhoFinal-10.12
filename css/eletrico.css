@@ -89,6 +89,11 @@
     font-weight: 600; /* Responsavel por definir a espessura da fonte, nesse caso, deixando o texto mais grosso */
 }
 
+.cartao-pokemon{
+    border: 6px solid var(--eletrico);
+}
+
+
 @media (max-width: 960px) {
     .destaque {
         padding: 130px 0 70px;
