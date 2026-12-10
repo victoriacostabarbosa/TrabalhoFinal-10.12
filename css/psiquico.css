@@ -173,7 +173,7 @@
     color: var(--psiquico-forte);        /* texto roxo */
 }
 
-/* ===== TÍTULO PRINCIPAL (h1) da faixa do topo ===== */
+/* ===== TÍTULO PRINCIPAL (h1) da faixa do topo =-==== */
 .destaque-psiquico h1 {
     color: var(--psiquico-escuro);       /* roxo escuro */
 }
@@ -181,7 +181,7 @@
 /* ===== BOTÃO "Conhecer o elemento" ===== */
 .botao-psiquico {
     background: linear-gradient(135deg, var(--psiquico), var(--psiquico-forte));   /* degradê diagonal de lilás a roxo */
-    box-shadow: 0 6px 16px rgba(138, 92, 192, 0.35);                               /* sombra roxa */
+    box-shadow: 0 6px 16px rgba(138, 92, 192, 0.35);                 /* sombra roxa  no botao*/
 }
 
 /* Quando o mouse passa por cima: a sombra cresce */
