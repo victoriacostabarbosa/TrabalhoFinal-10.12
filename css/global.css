@@ -532,8 +532,8 @@ code {
 
 @media (max-width: 960px) {
 
-    .conteudo-cabecalho{
-        padding: 0px 10px;
+    .conteudo-cabecalho {
+        padding: 10px 10px;
         gap: 5px;
     }
 
@@ -570,9 +570,6 @@ code {
 }
 
 @media (max-width: 800px) {
-    html {
-        scroll-padding-top: 145px;
-    }
 
     .conteudo-cabecalho {
         flex-wrap: wrap;
@@ -595,19 +592,19 @@ code {
 
     .secao,
     .destaque {
-        padding-top: 150px;
+        padding-top: 175px;
     }
 }
 
 @media (max-width: 520px) {
 
     .conteudo-cabecalho{
-        padding: 0px 10px;
+        padding: 10px 10px;
     }
 
     .secao,
     .destaque {
-        padding: 150px 0 55px;
+        padding: 175px 0 55px;
     }
 
     .texto-destaque h1 {
